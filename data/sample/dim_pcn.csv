@@ -1,0 +1,9 @@
+pcn_id,pcn_name,pcn_short,setting,latitude,longitude,pcn_order,same_day_hub
+P01,Ashdene Central PCN,Ashdene Central,Urban,54.084,-0.433,1,1
+P02,Ashdene North PCN,Ashdene North,Urban,54.112,-0.451,2,0
+P03,Millbeck PCN,Millbeck,Urban,54.061,-0.478,3,1
+P04,Hollinbrook PCN,Hollinbrook,Suburban,54.039,-0.392,4,0
+P05,Saltmere Coast PCN,Saltmere Coast,Coastal,54.153,-0.238,5,1
+P06,Wolds Rural PCN,Wolds Rural,Rural,54.012,-0.649,6,0
+P07,Kestrel Vale PCN,Kestrel Vale,Suburban,54.128,-0.56,7,0
+P08,Larkhollow PCN,Larkhollow,Market town,53.985,-0.505,8,0

@@ -1,0 +1,14 @@
+staff_group,staff_category,arrs_funded,staff_order,is_clinical
+GP (fully qualified),GP,0,1,1
+GP in training,GP in training,0,2,1
+Practice nurse,Nurse,0,3,1
+Healthcare assistant / phlebotomist,Direct patient care,0,4,1
+Clinical pharmacist,ARRS,1,5,1
+Pharmacy technician,ARRS,1,6,1
+Care coordinator,ARRS,1,7,1
+Social prescribing link worker,ARRS,1,8,1
+First contact physiotherapist,ARRS,1,9,1
+Paramedic,ARRS,1,10,1
+Mental health practitioner,ARRS,1,11,1
+Physician associate,ARRS,1,12,1
+Admin / non-clinical,Admin / non-clinical,0,13,0

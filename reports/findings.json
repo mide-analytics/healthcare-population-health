@@ -1,0 +1,597 @@
+{
+ "latest_month": "Oct 2026",
+ "py_month": "Oct 2025",
+ "population": {
+  "latest": 384710,
+  "py": 382395,
+  "growth": 0.0061,
+  "practices": 36,
+  "pcns": 8,
+  "share_65_plus": 0.1869,
+  "share_q1": 0.2059
+ },
+ "appts": {
+  "latest": {
+   "appointments": 222857,
+   "per_1000": 579.3,
+   "same_day": 0.4416,
+   "within_2w": 0.7856,
+   "over_28": 0.0698,
+   "f2f": 0.6043,
+   "gp_share": 0.4313,
+   "dna": 0.04,
+   "urgent_share": 0.2005,
+   "urgent_same_day": 0.8066
+  },
+  "py": {
+   "appointments": 225161,
+   "per_1000": 588.8,
+   "same_day": 0.4393,
+   "within_2w": 0.7868,
+   "over_28": 0.0698,
+   "f2f": 0.6021,
+   "gp_share": 0.4368,
+   "dna": 0.0406,
+   "urgent_share": 0.2032,
+   "urgent_same_day": 0.7781
+  },
+  "2024/25": {
+   "appointments": 2323184,
+   "per_1000": 6110.7,
+   "same_day": 0.4326,
+   "within_2w": 0.7822,
+   "over_28": 0.0714,
+   "f2f": 0.5998,
+   "gp_share": 0.4487,
+   "dna": 0.0402,
+   "urgent_share": 0.2025,
+   "urgent_same_day": 0.7609,
+   "per_1000_year": 6111.0
+  },
+  "2025/26": {
+   "appointments": 2370577,
+   "per_1000": 6200.8,
+   "same_day": 0.4365,
+   "within_2w": 0.7824,
+   "over_28": 0.0714,
+   "f2f": 0.6011,
+   "gp_share": 0.4387,
+   "dna": 0.0403,
+   "urgent_share": 0.2024,
+   "urgent_same_day": 0.7792,
+   "per_1000_year": 6201.0
+  }
+ },
+ "w2_by_pcn": {
+  "Saltmere Coast": 0.7328,
+  "Ashdene Central": 0.7613,
+  "Millbeck": 0.7866,
+  "Kestrel Vale": 0.7905,
+  "Larkhollow": 0.7928,
+  "Wolds Rural": 0.8035,
+  "Hollinbrook": 0.817,
+  "Ashdene North": 0.8203
+ },
+ "per1000_by_pcn": {
+  "Millbeck": 545.7,
+  "Hollinbrook": 551.4,
+  "Ashdene North": 556.5,
+  "Ashdene Central": 560.9,
+  "Kestrel Vale": 575.7,
+  "Wolds Rural": 581.1,
+  "Saltmere Coast": 632.2,
+  "Larkhollow": 648.6
+ },
+ "w2_lowest_pcn": "Saltmere Coast",
+ "w2_practice_range": [
+  0.6773,
+  0.8819
+ ],
+ "w2_lowest_practice": "Harbour Medical Practice",
+ "dna_by_band": {
+  "1 day": 0.0337,
+  "15 to 21 days": 0.0651,
+  "2 to 7 days": 0.0456,
+  "22 to 28 days": 0.0747,
+  "8 to 14 days": 0.0567,
+  "More than 28 days": 0.0818,
+  "Same day": 0.0185
+ },
+ "mode_share": {
+  "Face to face": 0.598,
+  "Home visit": 0.0063,
+  "Online / video": 0.0685,
+  "Telephone": 0.3041,
+  "Unknown": 0.0232
+ },
+ "dna_by_imd": {
+  "1": 0.0535,
+  "2": 0.0428,
+  "3": 0.0392,
+  "4": 0.0315,
+  "5": 0.0248
+ },
+ "hub_effect": {
+  "hub_before": 0.7612,
+  "hub_after": 0.8133,
+  "other_before": 0.7664,
+  "other_after": 0.7825
+ },
+ "workforce": {
+  "latest": {
+   "gp_fte": 167.6,
+   "gp_per_10k": 4.36,
+   "patients_per_gp": 2295.0,
+   "nurse_per_10k": 2.63,
+   "arrs_fte": 149.3,
+   "clinical_fte": 533.7,
+   "total_fte": 976.4
+  },
+  "py": {
+   "gp_fte": 163.3,
+   "gp_per_10k": 4.27,
+   "patients_per_gp": 2342.0,
+   "nurse_per_10k": 2.61,
+   "arrs_fte": 143.8,
+   "clinical_fte": 518.5,
+   "total_fte": 960.1
+  },
+  "apr24": {
+   "gp_fte": 154.5,
+   "gp_per_10k": 4.08,
+   "patients_per_gp": 2454.0,
+   "nurse_per_10k": 2.6,
+   "arrs_fte": 135.4,
+   "clinical_fte": 498.2,
+   "total_fte": 927.2
+  }
+ },
+ "ppg_by_pcn": {
+  "Millbeck": 2702.0,
+  "Hollinbrook": 2429.0,
+  "Larkhollow": 2399.0,
+  "Ashdene Central": 2386.0,
+  "Saltmere Coast": 2264.0,
+  "Ashdene North": 2201.0,
+  "Wolds Rural": 2071.0,
+  "Kestrel Vale": 2019.0
+ },
+ "ppg_highest_pcn": "Millbeck",
+ "arrs_roles": {
+  "Clinical pharmacist": 43.6,
+  "Care coordinator": 32.4,
+  "Social prescribing link worker": 18.2,
+  "Pharmacy technician": 16.6,
+  "Mental health practitioner": 11.6,
+  "First contact physiotherapist": 10.8,
+  "Paramedic": 8.4,
+  "Physician associate": 7.7
+ },
+ "appts_per_clinical_fte": 418.0,
+ "ltc": {
+  "latest": {
+   "prev": {
+    "Atrial fibrillation": 0.0252,
+    "Asthma": 0.0658,
+    "Coronary heart disease": 0.0328,
+    "Chronic kidney disease": 0.0415,
+    "COPD": 0.0217,
+    "Depression": 0.1621,
+    "Diabetes": 0.086,
+    "Hypertension": 0.1735,
+    "Obesity": 0.1546,
+    "Stroke and TIA": 0.021
+   },
+   "ind": {
+    "Atrial fibrillation": 0.9018,
+    "Asthma": 0.699,
+    "Coronary heart disease": 0.7802,
+    "COPD": 0.7086,
+    "Diabetes": 0.6346,
+    "Hypertension": 0.6799,
+    "Stroke and TIA": 0.7551
+   },
+   "hyp_detection": 0.745,
+   "hyp_register": 66746,
+   "hyp_undiagnosed": 22840
+  },
+  "py": {
+   "prev": {
+    "Atrial fibrillation": 0.0246,
+    "Asthma": 0.0659,
+    "Coronary heart disease": 0.0331,
+    "Chronic kidney disease": 0.0411,
+    "COPD": 0.0215,
+    "Depression": 0.1551,
+    "Diabetes": 0.0842,
+    "Hypertension": 0.1662,
+    "Obesity": 0.1503,
+    "Stroke and TIA": 0.0208
+   },
+   "ind": {
+    "Atrial fibrillation": 0.8886,
+    "Asthma": 0.6836,
+    "Coronary heart disease": 0.7795,
+    "COPD": 0.7041,
+    "Diabetes": 0.6276,
+    "Hypertension": 0.6672,
+    "Stroke and TIA": 0.7474
+   },
+   "hyp_detection": 0.7127,
+   "hyp_register": 63551,
+   "hyp_undiagnosed": 25620
+  },
+  "mar26": {
+   "prev": {
+    "Atrial fibrillation": 0.0253,
+    "Asthma": 0.0655,
+    "Coronary heart disease": 0.033,
+    "Chronic kidney disease": 0.0424,
+    "COPD": 0.0215,
+    "Depression": 0.158,
+    "Diabetes": 0.085,
+    "Hypertension": 0.1697,
+    "Obesity": 0.1532,
+    "Stroke and TIA": 0.021
+   },
+   "ind": {
+    "Atrial fibrillation": 0.9174,
+    "Asthma": 0.7311,
+    "Coronary heart disease": 0.824,
+    "COPD": 0.7567,
+    "Diabetes": 0.6765,
+    "Hypertension": 0.7105,
+    "Stroke and TIA": 0.7905
+   },
+   "hyp_detection": 0.7276,
+   "hyp_register": 65038,
+   "hyp_undiagnosed": 24351
+  },
+  "mar25": {
+   "prev": {
+    "Atrial fibrillation": 0.0246,
+    "Asthma": 0.0653,
+    "Coronary heart disease": 0.032,
+    "Chronic kidney disease": 0.041,
+    "COPD": 0.0216,
+    "Depression": 0.1514,
+    "Diabetes": 0.0835,
+    "Hypertension": 0.1635,
+    "Obesity": 0.1481,
+    "Stroke and TIA": 0.021
+   },
+   "ind": {
+    "Atrial fibrillation": 0.9018,
+    "Asthma": 0.7206,
+    "Coronary heart disease": 0.8054,
+    "COPD": 0.7523,
+    "Diabetes": 0.6647,
+    "Hypertension": 0.6887,
+    "Stroke and TIA": 0.7687
+   },
+   "hyp_detection": 0.7004,
+   "hyp_register": 62311,
+   "hyp_undiagnosed": 26659
+  }
+ },
+ "bp_by_imd": {
+  "1": 0.6638,
+  "2": 0.6678,
+  "3": 0.6769,
+  "4": 0.6904,
+  "5": 0.7213
+ },
+ "bp_gap_q5_q1_pts": 5.8,
+ "bp_lowest_practice": "Lighthouse Surgery",
+ "bp_lowest_value": 0.607,
+ "bp_practices_below_65": 6,
+ "childhood_r12": {
+  "latest": {
+   "6-in-1 at 12 months": 0.9009,
+   "MMR1 at 24 months": 0.8736,
+   "MMR2 at 5 years": 0.8378
+  },
+  "py": {
+   "6-in-1 at 12 months": 0.8954,
+   "MMR1 at 24 months": 0.8676,
+   "MMR2 at 5 years": 0.8286
+  },
+  "fy2025": {
+   "6-in-1 at 12 months": 0.8931,
+   "MMR1 at 24 months": 0.8698,
+   "MMR2 at 5 years": 0.8263
+  }
+ },
+ "mmr1_by_imd": {
+  "1": 0.8593,
+  "2": 0.8447,
+  "3": 0.8975,
+  "4": 0.8875,
+  "5": 0.9139
+ },
+ "mmr1_by_pcn": {
+  "Saltmere Coast": 0.8282,
+  "Millbeck": 0.8309,
+  "Ashdene North": 0.8743,
+  "Hollinbrook": 0.8783,
+  "Ashdene Central": 0.8799,
+  "Larkhollow": 0.8949,
+  "Kestrel Vale": 0.9059,
+  "Wolds Rural": 0.9198
+ },
+ "mmr1_lowest_pcn": "Saltmere Coast",
+ "flu65": {
+  "2024/25 final": 0.7335,
+  "2025/26 final": 0.734,
+  "2026/27 to Oct": 0.574,
+  "2025/26 to Oct": 0.5726,
+  "2024/25 to Oct": 0.5721
+ },
+ "flu_other_2025": {
+  "Flu under 65 at risk": 0.391,
+  "Flu 2 to 3 years": 0.417
+ },
+ "screening": {
+  "latest": {
+   "Bowel 60 to 74": 0.7329,
+   "Breast 53 to 70": 0.7178,
+   "Cervical 25 to 49": 0.6472,
+   "Cervical 50 to 64": 0.7386
+  },
+  "py": {
+   "Bowel 60 to 74": 0.7257,
+   "Breast 53 to 70": 0.7154,
+   "Cervical 25 to 49": 0.6531,
+   "Cervical 50 to 64": 0.7384
+  }
+ },
+ "screening_by_imd": {
+  "Bowel 60 to 74|1": 0.6885,
+  "Bowel 60 to 74|2": 0.7082,
+  "Bowel 60 to 74|3": 0.7451,
+  "Bowel 60 to 74|4": 0.7639,
+  "Bowel 60 to 74|5": 0.7838,
+  "Breast 53 to 70|1": 0.6653,
+  "Breast 53 to 70|2": 0.6943,
+  "Breast 53 to 70|3": 0.7393,
+  "Breast 53 to 70|4": 0.7432,
+  "Breast 53 to 70|5": 0.7749,
+  "Cervical 25 to 49|1": 0.5949,
+  "Cervical 25 to 49|2": 0.6202,
+  "Cervical 25 to 49|3": 0.6682,
+  "Cervical 25 to 49|4": 0.6838,
+  "Cervical 25 to 49|5": 0.7127,
+  "Cervical 50 to 64|1": 0.7039,
+  "Cervical 50 to 64|2": 0.7176,
+  "Cervical 50 to 64|3": 0.754,
+  "Cervical 50 to 64|4": 0.7624,
+  "Cervical 50 to 64|5": 0.7785
+ },
+ "cervical_gap_pts": 11.8,
+ "hospital": {
+  "ACSC emergency admissions": {
+   "latest_r12": 9.02,
+   "py_r12": 9.43,
+   "q1": 10.46,
+   "q5": 6.62
+  },
+  "Emergency admissions": {
+   "latest_r12": 112.22,
+   "py_r12": 110.58,
+   "q1": 120.55,
+   "q5": 96.62
+  },
+  "A&E attendances": {
+   "latest_r12": 299.26,
+   "py_r12": 294.5,
+   "q1": 351.34,
+   "q5": 232.37
+  }
+ },
+ "acsc_ratio_q1_q5": 1.58,
+ "acsc_by_imd": {
+  "1": 10.46,
+  "2": 9.79,
+  "3": 9.04,
+  "4": 7.88,
+  "5": 6.62
+ },
+ "whatif": {
+  "0": {
+   "bp_mar27": 0.7279,
+   "extra": 0,
+   "strokes": 0.0,
+   "mis": 0.0,
+   "events": 0.0
+  },
+  "1": {
+   "bp_mar27": 0.7379,
+   "extra": 621,
+   "strokes": 9.3,
+   "mis": 6.2,
+   "events": 15.5
+  },
+  "2": {
+   "bp_mar27": 0.7479,
+   "extra": 1242,
+   "strokes": 18.6,
+   "mis": 12.4,
+   "events": 31.0
+  },
+  "3": {
+   "bp_mar27": 0.7579,
+   "extra": 1864,
+   "strokes": 27.8,
+   "mis": 18.6,
+   "events": 46.4
+  },
+  "4": {
+   "bp_mar27": 0.7679,
+   "extra": 2485,
+   "strokes": 37.1,
+   "mis": 24.9,
+   "events": 61.9
+  },
+  "5": {
+   "bp_mar27": 0.7779,
+   "extra": 3106,
+   "strokes": 46.4,
+   "mis": 31.1,
+   "events": 77.4
+  },
+  "6": {
+   "bp_mar27": 0.7879,
+   "extra": 3727,
+   "strokes": 55.6,
+   "mis": 37.3,
+   "events": 92.9
+  },
+  "7": {
+   "bp_mar27": 0.7979,
+   "extra": 4349,
+   "strokes": 64.9,
+   "mis": 43.5,
+   "events": 108.4
+  },
+  "8": {
+   "bp_mar27": 0.8079,
+   "extra": 4970,
+   "strokes": 74.2,
+   "mis": 49.7,
+   "events": 123.9
+  },
+  "9": {
+   "bp_mar27": 0.8179,
+   "extra": 5591,
+   "strokes": 83.4,
+   "mis": 55.9,
+   "events": 139.3
+  },
+  "10": {
+   "bp_mar27": 0.8279,
+   "extra": 6212,
+   "strokes": 92.7,
+   "mis": 62.1,
+   "events": 154.8
+  }
+ },
+ "bp_mar27_no_change": 0.7279,
+ "uplift_for_75": 3.0,
+ "uplift_for_80": 8.0,
+ "calibration": [
+  {
+   "metric": "Appointments per 1,000 patients (latest month)",
+   "trust": 579.3,
+   "england": 565.873,
+   "source": "Appointments in General Practice Sep 2026: 34.1m practice appointments, 63m registered (scaled to Oct working days)"
+  },
+  {
+   "metric": "Booked same day",
+   "trust": 0.4416,
+   "england": 0.45,
+   "source": "Appointments in General Practice Sep 2026: 45.0%"
+  },
+  {
+   "metric": "Within 2 weeks of booking",
+   "trust": 0.7856,
+   "england": 0.808,
+   "source": "Appointments in General Practice Sep 2026: 80.8%"
+  },
+  {
+   "metric": "More than 28 days",
+   "trust": 0.0698,
+   "england": 0.063,
+   "source": "Appointments in General Practice Sep 2026: 6.3%"
+  },
+  {
+   "metric": "Face to face",
+   "trust": 0.6043,
+   "england": 0.599,
+   "source": "Appointments in General Practice Sep 2026: 59.9%"
+  },
+  {
+   "metric": "Did not attend",
+   "trust": 0.04,
+   "england": 0.042,
+   "source": "Appointments in General Practice Sep 2026: 4.2%"
+  },
+  {
+   "metric": "Clinically urgent seen same day",
+   "trust": 0.8066,
+   "england": 0.785,
+   "source": "Appointments in General Practice Sep 2026: 78.5%"
+  },
+  {
+   "metric": "Patients per fully qualified GP FTE",
+   "trust": 2295.0,
+   "england": 2143.0,
+   "source": "General Practice Workforce 30 Sep 2026: 2,143"
+  },
+  {
+   "metric": "Hypertension recorded prevalence",
+   "trust": 0.1735,
+   "england": 0.158,
+   "source": "QOF 2025-26: 15.8%"
+  },
+  {
+   "metric": "Diabetes recorded prevalence (adults)",
+   "trust": 0.086,
+   "england": 0.079,
+   "source": "QOF 2024-25: 7.9% (17+)"
+  },
+  {
+   "metric": "Hypertension treated to target",
+   "trust": 0.6799,
+   "england": 0.6866,
+   "source": "CVDPREVENT to Sep 2025 (CVDP007HYP, all ages): 68.7%"
+  },
+  {
+   "metric": "6-in-1 at 12 months (12 months)",
+   "trust": 0.8931,
+   "england": 0.905,
+   "source": "COVER 2025-26: 90.5%"
+  },
+  {
+   "metric": "MMR1 at 24 months (12 months)",
+   "trust": 0.8698,
+   "england": 0.879,
+   "source": "COVER 2025-26: 87.9%"
+  },
+  {
+   "metric": "MMR2 at 5 years (12 months)",
+   "trust": 0.8263,
+   "england": 0.838,
+   "source": "COVER 2025-26: 83.8%"
+  },
+  {
+   "metric": "Flu 65 and over (2025/26 final)",
+   "trust": 0.734,
+   "england": 0.745,
+   "source": "UKHSA seasonal flu uptake 2025-26: 74.5%"
+  },
+  {
+   "metric": "Cervical screening 25 to 49",
+   "trust": 0.6472,
+   "england": 0.661,
+   "source": "PHOF / Fingertips 2024: 66.1%"
+  },
+  {
+   "metric": "Breast screening 53 to 70",
+   "trust": 0.7178,
+   "england": 0.717,
+   "source": "PHOF / Fingertips 2025: 71.7%"
+  },
+  {
+   "metric": "Bowel screening 60 to 74",
+   "trust": 0.7329,
+   "england": 0.729,
+   "source": "PHOF / Fingertips 2025: 72.9%"
+  },
+  {
+   "metric": "ACSC emergency admissions per 1,000 a year",
+   "trust": 9.02,
+   "england": 8.0,
+   "source": "NHS Outcomes Framework 2.3.i: ~800 per 100,000 (indicative)"
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+month_start,practice_code,appt_mode,hcp_type,booking_band,urgency,urgent,appointments,attended,dna,unknown_status
+2024-04-01,X80101,Face to face,GP,1 day,Non-urgent,0,39,34,5,0
+2024-04-01,X80101,Face to face,GP,1 day,Urgent,1,15,13,2,0
+2024-04-01,X80101,Face to face,GP,15 to 21 days,Non-urgent,0,63,47,10,6
+2024-04-01,X80101,Face to face,GP,2 to 7 days,Non-urgent,0,118,103,11,4
+2024-04-01,X80101,Face to face,GP,2 to 7 days,Urgent,1,14,11,3,0
+2024-04-01,X80101,Face to face,GP,22 to 28 days,Non-urgent,0,40,28,9,3
+2024-04-01,X80101,Face to face,GP,8 to 14 days,Non-urgent,0,89,75,9,5
+2024-04-01,X80101,Face to face,GP,8 to 14 days,Urgent,1,8,8,0,0
+2024-04-01,X80101,Face to face,GP,More than 28 days,Non-urgent,0,42,37,3,2
+2024-04-01,X80101,Face to face,GP,Same day,Non-urgent,0,238,219,6,13
+2024-04-01,X80101,Face to face,GP,Same day,Urgent,1,148,130,5,13
+2024-04-01,X80101,Face to face,Nurse,1 day,Non-urgent,0,31,27,2,2
+2024-04-01,X80101,Face to face,Nurse,1 day,Urgent,1,10,9,1,0
+2024-04-01,X80101,Face to face,Nurse,15 to 21 days,Non-urgent,0,39,29,8,2
+2024-04-01,X80101,Face to face,Nurse,2 to 7 days,Non-urgent,0,84,67,10,7
+2024-04-01,X80101,Face to face,Nurse,2 to 7 days,Urgent,1,7,6,1,0
+2024-04-01,X80101,Face to face,Nurse,22 to 28 days,Non-urgent,0,28,22,5,1
+2024-04-01,X80101,Face to face,Nurse,22 to 28 days,Urgent,1,1,0,0,1
+2024-04-01,X80101,Face to face,Nurse,8 to 14 days,Non-urgent,0,73,62,9,2
+2024-04-01,X80101,Face to face,Nurse,8 to 14 days,Urgent,1,3,2,1,0
+2024-04-01,X80101,Face to face,Nurse,More than 28 days,Non-urgent,0,42,35,7,0
+2024-04-01,X80101,Face to face,Nurse,Same day,Non-urgent,0,124,114,4,6
+2024-04-01,X80101,Face to face,Nurse,Same day,Urgent,1,77,67,0,10
+2024-04-01,X80101,Face to face,Other direct patient care,1 day,Non-urgent,0,39,35,0,4
+2024-04-01,X80101,Face to face,Other direct patient care,1 day,Urgent,1,9,8,0,1
+2024-04-01,X80101,Face to face,Other direct patient care,15 to 21 days,Non-urgent,0,53,42,7,4
+2024-04-01,X80101,Face to face,Other direct patient care,15 to 21 days,Urgent,1,1,1,0,0
+2024-04-01,X80101,Face to face,Other direct patient care,2 to 7 days,Non-urgent,0,87,74,12,1
+2024-04-01,X80101,Face to face,Other direct patient care,2 to 7 days,Urgent,1,14,12,1,1
+2024-04-01,X80101,Face to face,Other direct patient care,22 to 28 days,Non-urgent,0,27,24,3,0
+2024-04-01,X80101,Face to face,Other direct patient care,8 to 14 days,Non-urgent,0,57,46,9,2
+2024-04-01,X80101,Face to face,Other direct patient care,8 to 14 days,Urgent,1,3,3,0,0
+2024-04-01,X80101,Face to face,Other direct patient care,More than 28 days,Non-urgent,0,35,25,8,2
+2024-04-01,X80101,Face to face,Other direct patient care,Same day,Non-urgent,0,178,158,7,13
+2024-04-01,X80101,Face to face,Other direct patient care,Same day,Urgent,1,70,66,1,3
+2024-04-01,X80101,Home visit,GP,1 day,Non-urgent,0,1,1,0,0
+2024-04-01,X80101,Home visit,GP,15 to 21 days,Non-urgent,0,1,0,0,1
+2024-04-01,X80101,Home visit,GP,2 to 7 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80101,Home visit,GP,22 to 28 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80101,Home visit,GP,8 to 14 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80101,Home visit,GP,Same day,Non-urgent,0,5,5,0,0
+2024-04-01,X80101,Home visit,GP,Same day,Urgent,1,3,3,0,0
+2024-04-01,X80101,Home visit,Nurse,1 day,Non-urgent,0,1,1,0,0
+2024-04-01,X80101,Home visit,Nurse,2 to 7 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80101,Home visit,Nurse,2 to 7 days,Urgent,1,1,1,0,0
+2024-04-01,X80101,Home visit,Other direct patient care,Same day,Urgent,1,2,2,0,0
+2024-04-01,X80101,Online / video,GP,1 day,Non-urgent,0,7,6,0,1
+2024-04-01,X80101,Online / video,GP,1 day,Urgent,1,2,2,0,0
+2024-04-01,X80101,Online / video,GP,15 to 21 days,Non-urgent,0,5,4,0,1
+2024-04-01,X80101,Online / video,GP,15 to 21 days,Urgent,1,1,1,0,0
+2024-04-01,X80101,Online / video,GP,2 to 7 days,Non-urgent,0,21,18,1,2
+2024-04-01,X80101,Online / video,GP,2 to 7 days,Urgent,1,1,1,0,0
+2024-04-01,X80101,Online / video,GP,22 to 28 days,Non-urgent,0,7,7,0,0
+2024-04-01,X80101,Online / video,GP,22 to 28 days,Urgent,1,1,1,0,0
+2024-04-01,X80101,Online / video,GP,8 to 14 days,Non-urgent,0,12,10,0,2
+2024-04-01,X80101,Online / video,GP,More than 28 days,Non-urgent,0,8,7,1,0
+2024-04-01,X80101,Online / video,GP,Same day,Non-urgent,0,46,42,0,4
+2024-04-01,X80101,Online / video,GP,Same day,Urgent,1,16,15,1,0
+2024-04-01,X80101,Online / video,Nurse,1 day,Non-urgent,0,1,1,0,0
+2024-04-01,X80101,Online / video,Nurse,15 to 21 days,Non-urgent,0,2,1,1,0
+2024-04-01,X80101,Online / video,Nurse,2 to 7 days,Non-urgent,0,6,6,0,0
+2024-04-01,X80101,Online / video,Nurse,2 to 7 days,Urgent,1,1,0,1,0
+2024-04-01,X80101,Online / video,Nurse,8 to 14 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80101,Online / video,Nurse,More than 28 days,Non-urgent,0,5,3,0,2
+2024-04-01,X80101,Online / video,Nurse,Same day,Non-urgent,0,3,3,0,0
+2024-04-01,X80101,Online / video,Nurse,Same day,Urgent,1,2,2,0,0
+2024-04-01,X80101,Online / video,Other direct patient care,1 day,Non-urgent,0,8,8,0,0
+2024-04-01,X80101,Online / video,Other direct patient care,1 day,Urgent,1,3,3,0,0
+2024-04-01,X80101,Online / video,Other direct patient care,15 to 21 days,Non-urgent,0,8,8,0,0
+2024-04-01,X80101,Online / video,Other direct patient care,2 to 7 days,Non-urgent,0,12,12,0,0
+2024-04-01,X80101,Online / video,Other direct patient care,2 to 7 days,Urgent,1,2,2,0,0
+2024-04-01,X80101,Online / video,Other direct patient care,22 to 28 days,Non-urgent,0,5,5,0,0
+2024-04-01,X80101,Online / video,Other direct patient care,8 to 14 days,Non-urgent,0,11,8,2,1
+2024-04-01,X80101,Online / video,Other direct patient care,More than 28 days,Non-urgent,0,8,7,1,0
+2024-04-01,X80101,Online / video,Other direct patient care,Same day,Non-urgent,0,18,17,1,0
+2024-04-01,X80101,Online / video,Other direct patient care,Same day,Urgent,1,15,15,0,0
+2024-04-01,X80101,Telephone,GP,1 day,Non-urgent,0,36,35,0,1
+2024-04-01,X80101,Telephone,GP,1 day,Urgent,1,12,10,0,2
+2024-04-01,X80101,Telephone,GP,15 to 21 days,Non-urgent,0,46,40,3,3
+2024-04-01,X80101,Telephone,GP,15 to 21 days,Urgent,1,1,1,0,0
+2024-04-01,X80101,Telephone,GP,2 to 7 days,Non-urgent,0,86,79,2,5
+2024-04-01,X80101,Telephone,GP,2 to 7 days,Urgent,1,10,10,0,0
+2024-04-01,X80101,Telephone,GP,22 to 28 days,Non-urgent,0,33,30,2,1
+2024-04-01,X80101,Telephone,GP,8 to 14 days,Non-urgent,0,75,65,5,5
+2024-04-01,X80101,Telephone,GP,8 to 14 days,Urgent,1,1,1,0,0
+2024-04-01,X80101,Telephone,GP,More than 28 days,Non-urgent,0,31,28,2,1
+2024-04-01,X80101,Telephone,GP,Same day,Non-urgent,0,224,214,3,7
+2024-04-01,X80101,Telephone,GP,Same day,Urgent,1,107,96,3,8
+2024-04-01,X80101,Telephone,Nurse,1 day,Non-urgent,0,3,3,0,0
+2024-04-01,X80101,Telephone,Nurse,1 day,Urgent,1,2,2,0,0
+2024-04-01,X80101,Telephone,Nurse,15 to 21 days,Non-urgent,0,4,4,0,0
+2024-04-01,X80101,Telephone,Nurse,2 to 7 days,Non-urgent,0,8,6,2,0
+2024-04-01,X80101,Telephone,Nurse,22 to 28 days,Non-urgent,0,3,3,0,0
+2024-04-01,X80101,Telephone,Nurse,8 to 14 days,Non-urgent,0,6,5,0,1
+2024-04-01,X80101,Telephone,Nurse,More than 28 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80101,Telephone,Nurse,Same day,Non-urgent,0,13,13,0,0
+2024-04-01,X80101,Telephone,Nurse,Same day,Urgent,1,9,8,0,1
+2024-04-01,X80101,Telephone,Other direct patient care,1 day,Non-urgent,0,19,19,0,0
+2024-04-01,X80101,Telephone,Other direct patient care,1 day,Urgent,1,8,4,2,2
+2024-04-01,X80101,Telephone,Other direct patient care,15 to 21 days,Non-urgent,0,23,18,3,2
+2024-04-01,X80101,Telephone,Other direct patient care,2 to 7 days,Non-urgent,0,45,42,1,2
+2024-04-01,X80101,Telephone,Other direct patient care,2 to 7 days,Urgent,1,9,8,1,0
+2024-04-01,X80101,Telephone,Other direct patient care,22 to 28 days,Non-urgent,0,14,13,0,1
+2024-04-01,X80101,Telephone,Other direct patient care,22 to 28 days,Urgent,1,1,0,0,1
+2024-04-01,X80101,Telephone,Other direct patient care,8 to 14 days,Non-urgent,0,28,23,1,4
+2024-04-01,X80101,Telephone,Other direct patient care,8 to 14 days,Urgent,1,2,2,0,0
+2024-04-01,X80101,Telephone,Other direct patient care,More than 28 days,Non-urgent,0,14,13,0,1
+2024-04-01,X80101,Telephone,Other direct patient care,Same day,Non-urgent,0,90,81,1,8
+2024-04-01,X80101,Telephone,Other direct patient care,Same day,Urgent,1,60,50,3,7
+2024-04-01,X80101,Unknown,GP,1 day,Non-urgent,0,2,0,1,1
+2024-04-01,X80101,Unknown,GP,15 to 21 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80101,Unknown,GP,2 to 7 days,Non-urgent,0,7,7,0,0
+2024-04-01,X80101,Unknown,GP,More than 28 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80101,Unknown,GP,Same day,Non-urgent,0,8,8,0,0
+2024-04-01,X80101,Unknown,GP,Same day,Urgent,1,2,2,0,0
+2024-04-01,X80101,Unknown,Nurse,15 to 21 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80101,Unknown,Nurse,2 to 7 days,Non-urgent,0,5,3,1,1
+2024-04-01,X80101,Unknown,Nurse,22 to 28 days,Non-urgent,0,3,2,1,0
+2024-04-01,X80101,Unknown,Nurse,8 to 14 days,Non-urgent,0,3,3,0,0
+2024-04-01,X80101,Unknown,Nurse,More than 28 days,Non-urgent,0,2,1,1,0
+2024-04-01,X80101,Unknown,Nurse,Same day,Non-urgent,0,4,4,0,0
+2024-04-01,X80101,Unknown,Nurse,Same day,Urgent,1,3,3,0,0
+2024-04-01,X80101,Unknown,Other direct patient care,1 day,Non-urgent,0,3,3,0,0
+2024-04-01,X80101,Unknown,Other direct patient care,15 to 21 days,Non-urgent,0,3,0,2,1
+2024-04-01,X80101,Unknown,Other direct patient care,2 to 7 days,Non-urgent,0,6,5,0,1
+2024-04-01,X80101,Unknown,Other direct patient care,Same day,Non-urgent,0,6,6,0,0
+2024-04-01,X80101,Unknown,Other direct patient care,Same day,Urgent,1,4,4,0,0
+2024-04-01,X80102,Face to face,GP,1 day,Non-urgent,0,66,59,2,5
+2024-04-01,X80102,Face to face,GP,1 day,Urgent,1,38,35,1,2
+2024-04-01,X80102,Face to face,GP,15 to 21 days,Non-urgent,0,209,172,27,10
+2024-04-01,X80102,Face to face,GP,15 to 21 days,Urgent,1,1,1,0,0
+2024-04-01,X80102,Face to face,GP,2 to 7 days,Non-urgent,0,211,177,18,16
+2024-04-01,X80102,Face to face,GP,2 to 7 days,Urgent,1,42,34,5,3
+2024-04-01,X80102,Face to face,GP,22 to 28 days,Non-urgent,0,141,123,14,4
+2024-04-01,X80102,Face to face,GP,22 to 28 days,Urgent,1,3,3,0,0
+2024-04-01,X80102,Face to face,GP,8 to 14 days,Non-urgent,0,161,136,16,9
+2024-04-01,X80102,Face to face,GP,8 to 14 days,Urgent,1,15,13,2,0
+2024-04-01,X80102,Face to face,GP,More than 28 days,Non-urgent,0,176,144,22,10
+2024-04-01,X80102,Face to face,GP,Same day,Non-urgent,0,472,434,15,23
+2024-04-01,X80102,Face to face,GP,Same day,Urgent,1,247,226,8,13
+2024-04-01,X80102,Face to face,Nurse,1 day,Non-urgent,0,75,65,3,7
+2024-04-01,X80102,Face to face,Nurse,1 day,Urgent,1,23,19,2,2
+2024-04-01,X80102,Face to face,Nurse,15 to 21 days,Non-urgent,0,170,142,14,14
+2024-04-01,X80102,Face to face,Nurse,15 to 21 days,Urgent,1,1,1,0,0
+2024-04-01,X80102,Face to face,Nurse,2 to 7 days,Non-urgent,0,160,146,9,5
+2024-04-01,X80102,Face to face,Nurse,2 to 7 days,Urgent,1,25,23,0,2
+2024-04-01,X80102,Face to face,Nurse,22 to 28 days,Non-urgent,0,108,93,9,6
+2024-04-01,X80102,Face to face,Nurse,22 to 28 days,Urgent,1,2,2,0,0
+2024-04-01,X80102,Face to face,Nurse,8 to 14 days,Non-urgent,0,113,99,6,8
+2024-04-01,X80102,Face to face,Nurse,8 to 14 days,Urgent,1,8,7,1,0
+2024-04-01,X80102,Face to face,Nurse,More than 28 days,Non-urgent,0,155,131,21,3
+2024-04-01,X80102,Face to face,Nurse,Same day,Non-urgent,0,222,201,7,14
+2024-04-01,X80102,Face to face,Nurse,Same day,Urgent,1,166,151,5,10
+2024-04-01,X80102,Face to face,Other direct patient care,1 day,Non-urgent,0,63,56,3,4
+2024-04-01,X80102,Face to face,Other direct patient care,1 day,Urgent,1,25,22,1,2
+2024-04-01,X80102,Face to face,Other direct patient care,15 to 21 days,Non-urgent,0,183,153,22,8
+2024-04-01,X80102,Face to face,Other direct patient care,15 to 21 days,Urgent,1,2,2,0,0
+2024-04-01,X80102,Face to face,Other direct patient care,2 to 7 days,Non-urgent,0,166,141,9,16
+2024-04-01,X80102,Face to face,Other direct patient care,2 to 7 days,Urgent,1,28,24,3,1
+2024-04-01,X80102,Face to face,Other direct patient care,22 to 28 days,Non-urgent,0,127,107,15,5
+2024-04-01,X80102,Face to face,Other direct patient care,22 to 28 days,Urgent,1,1,1,0,0
+2024-04-01,X80102,Face to face,Other direct patient care,8 to 14 days,Non-urgent,0,135,108,17,10
+2024-04-01,X80102,Face to face,Other direct patient care,8 to 14 days,Urgent,1,8,6,1,1
+2024-04-01,X80102,Face to face,Other direct patient care,More than 28 days,Non-urgent,0,155,132,19,4
+2024-04-01,X80102,Face to face,Other direct patient care,Same day,Non-urgent,0,314,288,9,17
+2024-04-01,X80102,Face to face,Other direct patient care,Same day,Urgent,1,238,214,11,13
+2024-04-01,X80102,Home visit,GP,1 day,Urgent,1,2,2,0,0
+2024-04-01,X80102,Home visit,GP,15 to 21 days,Non-urgent,0,6,6,0,0
+2024-04-01,X80102,Home visit,GP,2 to 7 days,Non-urgent,0,4,3,0,1
+2024-04-01,X80102,Home visit,GP,22 to 28 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80102,Home visit,GP,8 to 14 days,Non-urgent,0,4,3,0,1
+2024-04-01,X80102,Home visit,GP,More than 28 days,Non-urgent,0,3,1,0,2
+2024-04-01,X80102,Home visit,GP,Same day,Non-urgent,0,9,7,0,2
+2024-04-01,X80102,Home visit,GP,Same day,Urgent,1,5,4,0,1
+2024-04-01,X80102,Home visit,Nurse,1 day,Non-urgent,0,1,1,0,0
+2024-04-01,X80102,Home visit,Nurse,1 day,Urgent,1,1,1,0,0
+2024-04-01,X80102,Home visit,Nurse,15 to 21 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80102,Home visit,Nurse,2 to 7 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80102,Home visit,Nurse,22 to 28 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80102,Home visit,Nurse,8 to 14 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80102,Home visit,Nurse,More than 28 days,Non-urgent,0,2,1,0,1
+2024-04-01,X80102,Home visit,Nurse,Same day,Non-urgent,0,1,0,0,1
+2024-04-01,X80102,Home visit,Nurse,Same day,Urgent,1,1,1,0,0
+2024-04-01,X80102,Home visit,Other direct patient care,1 day,Non-urgent,0,1,1,0,0
+2024-04-01,X80102,Home visit,Other direct patient care,1 day,Urgent,1,1,1,0,0
+2024-04-01,X80102,Home visit,Other direct patient care,15 to 21 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80102,Home visit,Other direct patient care,2 to 7 days,Non-urgent,0,3,2,0,1
+2024-04-01,X80102,Home visit,Other direct patient care,22 to 28 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80102,Home visit,Other direct patient care,8 to 14 days,Non-urgent,0,3,3,0,0
+2024-04-01,X80102,Home visit,Other direct patient care,Same day,Non-urgent,0,3,3,0,0
+2024-04-01,X80102,Home visit,Other direct patient care,Same day,Urgent,1,1,1,0,0
+2024-04-01,X80102,Online / video,GP,1 day,Non-urgent,0,11,10,0,1
+2024-04-01,X80102,Online / video,GP,1 day,Urgent,1,3,3,0,0
+2024-04-01,X80102,Online / video,GP,15 to 21 days,Non-urgent,0,29,26,0,3
+2024-04-01,X80102,Online / video,GP,15 to 21 days,Urgent,1,1,1,0,0
+2024-04-01,X80102,Online / video,GP,2 to 7 days,Non-urgent,0,23,18,4,1
+2024-04-01,X80102,Online / video,GP,2 to 7 days,Urgent,1,4,2,1,1
+2024-04-01,X80102,Online / video,GP,22 to 28 days,Non-urgent,0,21,19,1,1
+2024-04-01,X80102,Online / video,GP,8 to 14 days,Non-urgent,0,21,19,0,2
+2024-04-01,X80102,Online / video,GP,8 to 14 days,Urgent,1,1,1,0,0
+2024-04-01,X80102,Online / video,GP,More than 28 days,Non-urgent,0,22,19,2,1
+2024-04-01,X80102,Online / video,GP,Same day,Non-urgent,0,68,64,2,2
+2024-04-01,X80102,Online / video,GP,Same day,Urgent,1,44,41,0,3
+2024-04-01,X80102,Online / video,Nurse,1 day,Non-urgent,0,2,2,0,0
+2024-04-01,X80102,Online / video,Nurse,15 to 21 days,Non-urgent,0,4,2,0,2
+2024-04-01,X80102,Online / video,Nurse,2 to 7 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80102,Online / video,Nurse,2 to 7 days,Urgent,1,1,1,0,0
+2024-04-01,X80102,Online / video,Nurse,22 to 28 days,Non-urgent,0,4,4,0,0
+2024-04-01,X80102,Online / video,Nurse,8 to 14 days,Non-urgent,0,4,4,0,0
+2024-04-01,X80102,Online / video,Nurse,More than 28 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80102,Online / video,Nurse,Same day,Non-urgent,0,2,2,0,0
+2024-04-01,X80102,Online / video,Nurse,Same day,Urgent,1,1,1,0,0
+2024-04-01,X80102,Online / video,Other direct patient care,1 day,Non-urgent,0,14,13,1,0
+2024-04-01,X80102,Online / video,Other direct patient care,1 day,Urgent,1,4,4,0,0
+2024-04-01,X80102,Online / video,Other direct patient care,15 to 21 days,Non-urgent,0,22,21,0,1
+2024-04-01,X80102,Online / video,Other direct patient care,2 to 7 days,Non-urgent,0,18,18,0,0
+2024-04-01,X80102,Online / video,Other direct patient care,2 to 7 days,Urgent,1,5,5,0,0
+2024-04-01,X80102,Online / video,Other direct patient care,22 to 28 days,Non-urgent,0,20,17,2,1
+2024-04-01,X80102,Online / video,Other direct patient care,8 to 14 days,Non-urgent,0,22,17,3,2
+2024-04-01,X80102,Online / video,Other direct patient care,8 to 14 days,Urgent,1,1,1,0,0
+2024-04-01,X80102,Online / video,Other direct patient care,More than 28 days,Non-urgent,0,36,33,2,1
+2024-04-01,X80102,Online / video,Other direct patient care,Same day,Non-urgent,0,48,43,1,4
+2024-04-01,X80102,Online / video,Other direct patient care,Same day,Urgent,1,43,40,1,2
+2024-04-01,X80102,Telephone,GP,1 day,Non-urgent,0,71,67,3,1
+2024-04-01,X80102,Telephone,GP,1 day,Urgent,1,32,29,0,3
+2024-04-01,X80102,Telephone,GP,15 to 21 days,Non-urgent,0,179,154,13,12
+2024-04-01,X80102,Telephone,GP,15 to 21 days,Urgent,1,1,1,0,0
+2024-04-01,X80102,Telephone,GP,2 to 7 days,Non-urgent,0,141,128,3,10
+2024-04-01,X80102,Telephone,GP,2 to 7 days,Urgent,1,40,36,3,1
+2024-04-01,X80102,Telephone,GP,22 to 28 days,Non-urgent,0,103,96,4,3
+2024-04-01,X80102,Telephone,GP,22 to 28 days,Urgent,1,1,1,0,0
+2024-04-01,X80102,Telephone,GP,8 to 14 days,Non-urgent,0,117,106,2,9
+2024-04-01,X80102,Telephone,GP,8 to 14 days,Urgent,1,5,5,0,0
+2024-04-01,X80102,Telephone,GP,More than 28 days,Non-urgent,0,137,113,10,14
+2024-04-01,X80102,Telephone,GP,Same day,Non-urgent,0,372,338,5,29
+2024-04-01,X80102,Telephone,GP,Same day,Urgent,1,212,196,2,14
+2024-04-01,X80102,Telephone,Nurse,1 day,Non-urgent,0,9,7,1,1
+2024-04-01,X80102,Telephone,Nurse,1 day,Urgent,1,2,2,0,0
+2024-04-01,X80102,Telephone,Nurse,15 to 21 days,Non-urgent,0,21,18,1,2
+2024-04-01,X80102,Telephone,Nurse,2 to 7 days,Non-urgent,0,14,13,1,0
+2024-04-01,X80102,Telephone,Nurse,2 to 7 days,Urgent,1,2,1,0,1
+2024-04-01,X80102,Telephone,Nurse,22 to 28 days,Non-urgent,0,20,19,1,0
+2024-04-01,X80102,Telephone,Nurse,8 to 14 days,Non-urgent,0,18,17,0,1
+2024-04-01,X80102,Telephone,Nurse,8 to 14 days,Urgent,1,1,1,0,0
+2024-04-01,X80102,Telephone,Nurse,More than 28 days,Non-urgent,0,17,16,0,1
+2024-04-01,X80102,Telephone,Nurse,Same day,Non-urgent,0,37,34,2,1
+2024-04-01,X80102,Telephone,Nurse,Same day,Urgent,1,24,22,0,2
+2024-04-01,X80102,Telephone,Other direct patient care,1 day,Non-urgent,0,39,35,2,2
+2024-04-01,X80102,Telephone,Other direct patient care,1 day,Urgent,1,10,10,0,0
+2024-04-01,X80102,Telephone,Other direct patient care,15 to 21 days,Non-urgent,0,85,74,3,8
+2024-04-01,X80102,Telephone,Other direct patient care,15 to 21 days,Urgent,1,2,2,0,0
+2024-04-01,X80102,Telephone,Other direct patient care,2 to 7 days,Non-urgent,0,81,75,2,4
+2024-04-01,X80102,Telephone,Other direct patient care,2 to 7 days,Urgent,1,15,13,1,1
+2024-04-01,X80102,Telephone,Other direct patient care,22 to 28 days,Non-urgent,0,68,60,4,4
+2024-04-01,X80102,Telephone,Other direct patient care,8 to 14 days,Non-urgent,0,70,63,3,4
+2024-04-01,X80102,Telephone,Other direct patient care,8 to 14 days,Urgent,1,5,4,0,1
+2024-04-01,X80102,Telephone,Other direct patient care,More than 28 days,Non-urgent,0,75,66,4,5
+2024-04-01,X80102,Telephone,Other direct patient care,Same day,Non-urgent,0,158,148,1,9
+2024-04-01,X80102,Telephone,Other direct patient care,Same day,Urgent,1,119,109,2,8
+2024-04-01,X80102,Unknown,GP,1 day,Non-urgent,0,1,1,0,0
+2024-04-01,X80102,Unknown,GP,1 day,Urgent,1,3,2,0,1
+2024-04-01,X80102,Unknown,GP,15 to 21 days,Non-urgent,0,10,10,0,0
+2024-04-01,X80102,Unknown,GP,2 to 7 days,Non-urgent,0,14,14,0,0
+2024-04-01,X80102,Unknown,GP,2 to 7 days,Urgent,1,2,2,0,0
+2024-04-01,X80102,Unknown,GP,22 to 28 days,Non-urgent,0,4,4,0,0
+2024-04-01,X80102,Unknown,GP,8 to 14 days,Non-urgent,0,7,7,0,0
+2024-04-01,X80102,Unknown,GP,More than 28 days,Non-urgent,0,9,8,1,0
+2024-04-01,X80102,Unknown,GP,Same day,Non-urgent,0,13,13,0,0
+2024-04-01,X80102,Unknown,GP,Same day,Urgent,1,15,13,0,2
+2024-04-01,X80102,Unknown,Nurse,1 day,Non-urgent,0,1,1,0,0
+2024-04-01,X80102,Unknown,Nurse,1 day,Urgent,1,1,1,0,0
+2024-04-01,X80102,Unknown,Nurse,15 to 21 days,Non-urgent,0,8,7,1,0
+2024-04-01,X80102,Unknown,Nurse,2 to 7 days,Non-urgent,0,6,6,0,0
+2024-04-01,X80102,Unknown,Nurse,2 to 7 days,Urgent,1,1,1,0,0
+2024-04-01,X80102,Unknown,Nurse,22 to 28 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80102,Unknown,Nurse,8 to 14 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80102,Unknown,Nurse,More than 28 days,Non-urgent,0,5,5,0,0
+2024-04-01,X80102,Unknown,Nurse,Same day,Non-urgent,0,5,5,0,0
+2024-04-01,X80102,Unknown,Nurse,Same day,Urgent,1,3,3,0,0
+2024-04-01,X80102,Unknown,Other direct patient care,1 day,Non-urgent,0,5,5,0,0
+2024-04-01,X80102,Unknown,Other direct patient care,15 to 21 days,Non-urgent,0,11,8,1,2
+2024-04-01,X80102,Unknown,Other direct patient care,2 to 7 days,Non-urgent,0,7,6,1,0
+2024-04-01,X80102,Unknown,Other direct patient care,22 to 28 days,Non-urgent,0,7,6,1,0
+2024-04-01,X80102,Unknown,Other direct patient care,8 to 14 days,Non-urgent,0,4,4,0,0
+2024-04-01,X80102,Unknown,Other direct patient care,8 to 14 days,Urgent,1,1,1,0,0
+2024-04-01,X80102,Unknown,Other direct patient care,More than 28 days,Non-urgent,0,7,7,0,0
+2024-04-01,X80102,Unknown,Other direct patient care,Same day,Non-urgent,0,10,9,0,1
+2024-04-01,X80102,Unknown,Other direct patient care,Same day,Urgent,1,13,12,0,1
+2024-04-01,X80103,Face to face,GP,1 day,Non-urgent,0,67,61,3,3
+2024-04-01,X80103,Face to face,GP,1 day,Urgent,1,34,33,0,1
+2024-04-01,X80103,Face to face,GP,15 to 21 days,Non-urgent,0,117,95,14,8
+2024-04-01,X80103,Face to face,GP,15 to 21 days,Urgent,1,1,0,1,0
+2024-04-01,X80103,Face to face,GP,2 to 7 days,Non-urgent,0,208,172,20,16
+2024-04-01,X80103,Face to face,GP,2 to 7 days,Urgent,1,27,24,1,2
+2024-04-01,X80103,Face to face,GP,22 to 28 days,Non-urgent,0,69,59,7,3
+2024-04-01,X80103,Face to face,GP,22 to 28 days,Urgent,1,1,1,0,0
+2024-04-01,X80103,Face to face,GP,8 to 14 days,Non-urgent,0,149,123,17,9
+2024-04-01,X80103,Face to face,GP,8 to 14 days,Urgent,1,8,7,0,1
+2024-04-01,X80103,Face to face,GP,More than 28 days,Non-urgent,0,84,65,12,7
+2024-04-01,X80103,Face to face,GP,Same day,Non-urgent,0,418,383,13,22
+2024-04-01,X80103,Face to face,GP,Same day,Urgent,1,234,225,4,5
+2024-04-01,X80103,Face to face,Nurse,1 day,Non-urgent,0,45,42,2,1
+2024-04-01,X80103,Face to face,Nurse,1 day,Urgent,1,15,12,1,2
+2024-04-01,X80103,Face to face,Nurse,15 to 21 days,Non-urgent,0,82,72,4,6
+2024-04-01,X80103,Face to face,Nurse,15 to 21 days,Urgent,1,1,1,0,0
+2024-04-01,X80103,Face to face,Nurse,2 to 7 days,Non-urgent,0,155,139,11,5
+2024-04-01,X80103,Face to face,Nurse,2 to 7 days,Urgent,1,20,18,1,1
+2024-04-01,X80103,Face to face,Nurse,22 to 28 days,Non-urgent,0,82,67,13,2
+2024-04-01,X80103,Face to face,Nurse,8 to 14 days,Non-urgent,0,126,114,7,5
+2024-04-01,X80103,Face to face,Nurse,8 to 14 days,Urgent,1,3,3,0,0
+2024-04-01,X80103,Face to face,Nurse,More than 28 days,Non-urgent,0,72,60,9,3
+2024-04-01,X80103,Face to face,Nurse,Same day,Non-urgent,0,247,219,9,19
+2024-04-01,X80103,Face to face,Nurse,Same day,Urgent,1,140,126,4,10
+2024-04-01,X80103,Face to face,Other direct patient care,1 day,Non-urgent,0,51,44,2,5
+2024-04-01,X80103,Face to face,Other direct patient care,1 day,Urgent,1,27,23,1,3
+2024-04-01,X80103,Face to face,Other direct patient care,15 to 21 days,Non-urgent,0,111,96,13,2
+2024-04-01,X80103,Face to face,Other direct patient care,15 to 21 days,Urgent,1,2,2,0,0
+2024-04-01,X80103,Face to face,Other direct patient care,2 to 7 days,Non-urgent,0,177,157,12,8
+2024-04-01,X80103,Face to face,Other direct patient care,2 to 7 days,Urgent,1,28,26,2,0
+2024-04-01,X80103,Face to face,Other direct patient care,22 to 28 days,Non-urgent,0,73,61,9,3
+2024-04-01,X80103,Face to face,Other direct patient care,22 to 28 days,Urgent,1,1,1,0,0
+2024-04-01,X80103,Face to face,Other direct patient care,8 to 14 days,Non-urgent,0,147,124,13,10
+2024-04-01,X80103,Face to face,Other direct patient care,8 to 14 days,Urgent,1,10,10,0,0
+2024-04-01,X80103,Face to face,Other direct patient care,More than 28 days,Non-urgent,0,89,72,13,4
+2024-04-01,X80103,Face to face,Other direct patient care,Same day,Non-urgent,0,348,318,9,21
+2024-04-01,X80103,Face to face,Other direct patient care,Same day,Urgent,1,183,156,9,18
+2024-04-01,X80103,Home visit,GP,1 day,Non-urgent,0,1,1,0,0
+2024-04-01,X80103,Home visit,GP,15 to 21 days,Non-urgent,0,3,3,0,0
+2024-04-01,X80103,Home visit,GP,2 to 7 days,Non-urgent,0,3,3,0,0
+2024-04-01,X80103,Home visit,GP,2 to 7 days,Urgent,1,3,2,0,1
+2024-04-01,X80103,Home visit,GP,22 to 28 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80103,Home visit,GP,8 to 14 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80103,Home visit,GP,More than 28 days,Non-urgent,0,4,4,0,0
+2024-04-01,X80103,Home visit,GP,Same day,Non-urgent,0,5,5,0,0
+2024-04-01,X80103,Home visit,GP,Same day,Urgent,1,2,2,0,0
+2024-04-01,X80103,Home visit,Nurse,1 day,Non-urgent,0,2,1,0,1
+2024-04-01,X80103,Home visit,Nurse,15 to 21 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80103,Home visit,Nurse,2 to 7 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80103,Home visit,Nurse,More than 28 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80103,Home visit,Nurse,Same day,Non-urgent,0,2,2,0,0
+2024-04-01,X80103,Home visit,Other direct patient care,8 to 14 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80103,Home visit,Other direct patient care,More than 28 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80103,Home visit,Other direct patient care,Same day,Non-urgent,0,2,2,0,0
+2024-04-01,X80103,Home visit,Other direct patient care,Same day,Urgent,1,5,5,0,0
+2024-04-01,X80103,Online / video,GP,1 day,Non-urgent,0,15,14,1,0
+2024-04-01,X80103,Online / video,GP,1 day,Urgent,1,3,3,0,0
+2024-04-01,X80103,Online / video,GP,15 to 21 days,Non-urgent,0,16,14,2,0
+2024-04-01,X80103,Online / video,GP,15 to 21 days,Urgent,1,1,1,0,0
+2024-04-01,X80103,Online / video,GP,2 to 7 days,Non-urgent,0,30,29,1,0
+2024-04-01,X80103,Online / video,GP,2 to 7 days,Urgent,1,3,3,0,0
+2024-04-01,X80103,Online / video,GP,22 to 28 days,Non-urgent,0,12,8,0,4
+2024-04-01,X80103,Online / video,GP,8 to 14 days,Non-urgent,0,26,24,2,0
+2024-04-01,X80103,Online / video,GP,More than 28 days,Non-urgent,0,9,8,1,0
+2024-04-01,X80103,Online / video,GP,Same day,Non-urgent,0,44,41,1,2
+2024-04-01,X80103,Online / video,GP,Same day,Urgent,1,36,27,1,8
+2024-04-01,X80103,Online / video,Nurse,1 day,Non-urgent,0,3,3,0,0
+2024-04-01,X80103,Online / video,Nurse,15 to 21 days,Non-urgent,0,3,3,0,0
+2024-04-01,X80103,Online / video,Nurse,2 to 7 days,Non-urgent,0,8,7,1,0
+2024-04-01,X80103,Online / video,Nurse,2 to 7 days,Urgent,1,1,1,0,0
+2024-04-01,X80103,Online / video,Nurse,22 to 28 days,Non-urgent,0,4,3,1,0
+2024-04-01,X80103,Online / video,Nurse,8 to 14 days,Non-urgent,0,2,1,0,1
+2024-04-01,X80103,Online / video,Nurse,8 to 14 days,Urgent,1,1,0,0,1
+2024-04-01,X80103,Online / video,Nurse,More than 28 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80103,Online / video,Nurse,Same day,Non-urgent,0,5,4,0,1
+2024-04-01,X80103,Online / video,Nurse,Same day,Urgent,1,1,1,0,0
+2024-04-01,X80103,Online / video,Other direct patient care,1 day,Non-urgent,0,7,7,0,0
+2024-04-01,X80103,Online / video,Other direct patient care,1 day,Urgent,1,9,8,0,1
+2024-04-01,X80103,Online / video,Other direct patient care,15 to 21 days,Non-urgent,0,22,19,3,0
+2024-04-01,X80103,Online / video,Other direct patient care,15 to 21 days,Urgent,1,2,2,0,0
+2024-04-01,X80103,Online / video,Other direct patient care,2 to 7 days,Non-urgent,0,29,27,2,0
+2024-04-01,X80103,Online / video,Other direct patient care,2 to 7 days,Urgent,1,2,2,0,0
+2024-04-01,X80103,Online / video,Other direct patient care,22 to 28 days,Non-urgent,0,10,10,0,0
+2024-04-01,X80103,Online / video,Other direct patient care,8 to 14 days,Non-urgent,0,20,16,1,3
+2024-04-01,X80103,Online / video,Other direct patient care,More than 28 days,Non-urgent,0,17,15,1,1
+2024-04-01,X80103,Online / video,Other direct patient care,Same day,Non-urgent,0,41,38,1,2
+2024-04-01,X80103,Online / video,Other direct patient care,Same day,Urgent,1,31,31,0,0
+2024-04-01,X80103,Telephone,GP,1 day,Non-urgent,0,62,59,1,2
+2024-04-01,X80103,Telephone,GP,1 day,Urgent,1,24,20,0,4
+2024-04-01,X80103,Telephone,GP,15 to 21 days,Non-urgent,0,76,69,2,5
+2024-04-01,X80103,Telephone,GP,15 to 21 days,Urgent,1,2,2,0,0
+2024-04-01,X80103,Telephone,GP,2 to 7 days,Non-urgent,0,165,151,3,11
+2024-04-01,X80103,Telephone,GP,2 to 7 days,Urgent,1,21,20,0,1
+2024-04-01,X80103,Telephone,GP,22 to 28 days,Non-urgent,0,72,58,4,10
+2024-04-01,X80103,Telephone,GP,22 to 28 days,Urgent,1,1,1,0,0
+2024-04-01,X80103,Telephone,GP,8 to 14 days,Non-urgent,0,129,118,6,5
+2024-04-01,X80103,Telephone,GP,8 to 14 days,Urgent,1,5,3,0,2
+2024-04-01,X80103,Telephone,GP,More than 28 days,Non-urgent,0,75,67,5,3
+2024-04-01,X80103,Telephone,GP,Same day,Non-urgent,0,304,281,5,18
+2024-04-01,X80103,Telephone,GP,Same day,Urgent,1,155,148,0,7
+2024-04-01,X80103,Telephone,Nurse,1 day,Non-urgent,0,3,2,0,1
+2024-04-01,X80103,Telephone,Nurse,1 day,Urgent,1,1,1,0,0
+2024-04-01,X80103,Telephone,Nurse,15 to 21 days,Non-urgent,0,18,16,1,1
+2024-04-01,X80103,Telephone,Nurse,2 to 7 days,Non-urgent,0,24,22,1,1
+2024-04-01,X80103,Telephone,Nurse,2 to 7 days,Urgent,1,2,2,0,0
+2024-04-01,X80103,Telephone,Nurse,22 to 28 days,Non-urgent,0,4,4,0,0
+2024-04-01,X80103,Telephone,Nurse,8 to 14 days,Non-urgent,0,15,13,0,2
+2024-04-01,X80103,Telephone,Nurse,8 to 14 days,Urgent,1,1,1,0,0
+2024-04-01,X80103,Telephone,Nurse,More than 28 days,Non-urgent,0,4,4,0,0
+2024-04-01,X80103,Telephone,Nurse,Same day,Non-urgent,0,26,23,1,2
+2024-04-01,X80103,Telephone,Nurse,Same day,Urgent,1,19,19,0,0
+2024-04-01,X80103,Telephone,Other direct patient care,1 day,Non-urgent,0,40,38,1,1
+2024-04-01,X80103,Telephone,Other direct patient care,1 day,Urgent,1,13,12,0,1
+2024-04-01,X80103,Telephone,Other direct patient care,15 to 21 days,Non-urgent,0,64,56,5,3
+2024-04-01,X80103,Telephone,Other direct patient care,15 to 21 days,Urgent,1,2,1,1,0
+2024-04-01,X80103,Telephone,Other direct patient care,2 to 7 days,Non-urgent,0,102,96,3,3
+2024-04-01,X80103,Telephone,Other direct patient care,2 to 7 days,Urgent,1,11,11,0,0
+2024-04-01,X80103,Telephone,Other direct patient care,22 to 28 days,Non-urgent,0,48,40,2,6
+2024-04-01,X80103,Telephone,Other direct patient care,8 to 14 days,Non-urgent,0,75,68,4,3
+2024-04-01,X80103,Telephone,Other direct patient care,8 to 14 days,Urgent,1,4,3,0,1
+2024-04-01,X80103,Telephone,Other direct patient care,More than 28 days,Non-urgent,0,48,43,2,3
+2024-04-01,X80103,Telephone,Other direct patient care,Same day,Non-urgent,0,184,171,2,11
+2024-04-01,X80103,Telephone,Other direct patient care,Same day,Urgent,1,98,86,2,10
+2024-04-01,X80103,Unknown,GP,1 day,Non-urgent,0,3,3,0,0
+2024-04-01,X80103,Unknown,GP,1 day,Urgent,1,3,3,0,0
+2024-04-01,X80103,Unknown,GP,15 to 21 days,Non-urgent,0,6,6,0,0
+2024-04-01,X80103,Unknown,GP,15 to 21 days,Urgent,1,1,1,0,0
+2024-04-01,X80103,Unknown,GP,2 to 7 days,Non-urgent,0,7,7,0,0
+2024-04-01,X80103,Unknown,GP,2 to 7 days,Urgent,1,3,3,0,0
+2024-04-01,X80103,Unknown,GP,22 to 28 days,Non-urgent,0,5,5,0,0
+2024-04-01,X80103,Unknown,GP,8 to 14 days,Non-urgent,0,3,3,0,0
+2024-04-01,X80103,Unknown,GP,More than 28 days,Non-urgent,0,6,6,0,0
+2024-04-01,X80103,Unknown,GP,Same day,Non-urgent,0,17,14,1,2
+2024-04-01,X80103,Unknown,GP,Same day,Urgent,1,9,8,0,1
+2024-04-01,X80103,Unknown,Nurse,1 day,Non-urgent,0,2,2,0,0
+2024-04-01,X80103,Unknown,Nurse,1 day,Urgent,1,1,1,0,0
+2024-04-01,X80103,Unknown,Nurse,15 to 21 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80103,Unknown,Nurse,2 to 7 days,Non-urgent,0,7,7,0,0
+2024-04-01,X80103,Unknown,Nurse,22 to 28 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80103,Unknown,Nurse,8 to 14 days,Non-urgent,0,2,1,1,0
+2024-04-01,X80103,Unknown,Nurse,More than 28 days,Non-urgent,0,4,4,0,0
+2024-04-01,X80103,Unknown,Nurse,Same day,Non-urgent,0,4,4,0,0
+2024-04-01,X80103,Unknown,Nurse,Same day,Urgent,1,6,5,0,1
+2024-04-01,X80103,Unknown,Other direct patient care,1 day,Non-urgent,0,1,1,0,0
+2024-04-01,X80103,Unknown,Other direct patient care,1 day,Urgent,1,3,3,0,0
+2024-04-01,X80103,Unknown,Other direct patient care,15 to 21 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80103,Unknown,Other direct patient care,2 to 7 days,Non-urgent,0,5,4,1,0
+2024-04-01,X80103,Unknown,Other direct patient care,22 to 28 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80103,Unknown,Other direct patient care,8 to 14 days,Non-urgent,0,7,6,1,0
+2024-04-01,X80103,Unknown,Other direct patient care,More than 28 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80103,Unknown,Other direct patient care,Same day,Non-urgent,0,10,9,0,1
+2024-04-01,X80103,Unknown,Other direct patient care,Same day,Urgent,1,11,10,0,1
+2024-04-01,X80104,Face to face,GP,1 day,Non-urgent,0,97,85,4,8
+2024-04-01,X80104,Face to face,GP,1 day,Urgent,1,43,39,0,4
+2024-04-01,X80104,Face to face,GP,15 to 21 days,Non-urgent,0,152,124,22,6
+2024-04-01,X80104,Face to face,GP,15 to 21 days,Urgent,1,5,5,0,0
+2024-04-01,X80104,Face to face,GP,2 to 7 days,Non-urgent,0,237,204,22,11
+2024-04-01,X80104,Face to face,GP,2 to 7 days,Urgent,1,35,29,5,1
+2024-04-01,X80104,Face to face,GP,22 to 28 days,Non-urgent,0,104,82,17,5
+2024-04-01,X80104,Face to face,GP,22 to 28 days,Urgent,1,1,1,0,0
+2024-04-01,X80104,Face to face,GP,8 to 14 days,Non-urgent,0,175,150,16,9
+2024-04-01,X80104,Face to face,GP,8 to 14 days,Urgent,1,11,10,1,0
+2024-04-01,X80104,Face to face,GP,More than 28 days,Non-urgent,0,118,90,19,9
+2024-04-01,X80104,Face to face,GP,More than 28 days,Urgent,1,1,1,0,0
+2024-04-01,X80104,Face to face,GP,Same day,Non-urgent,0,481,444,14,23
+2024-04-01,X80104,Face to face,GP,Same day,Urgent,1,269,250,7,12
+2024-04-01,X80104,Face to face,Nurse,1 day,Non-urgent,0,73,67,2,4
+2024-04-01,X80104,Face to face,Nurse,1 day,Urgent,1,28,24,2,2
+2024-04-01,X80104,Face to face,Nurse,15 to 21 days,Non-urgent,0,101,82,12,7
+2024-04-01,X80104,Face to face,Nurse,15 to 21 days,Urgent,1,4,4,0,0
+2024-04-01,X80104,Face to face,Nurse,2 to 7 days,Non-urgent,0,200,181,10,9
+2024-04-01,X80104,Face to face,Nurse,2 to 7 days,Urgent,1,30,26,4,0
+2024-04-01,X80104,Face to face,Nurse,22 to 28 days,Non-urgent,0,85,71,11,3
+2024-04-01,X80104,Face to face,Nurse,22 to 28 days,Urgent,1,1,1,0,0
+2024-04-01,X80104,Face to face,Nurse,8 to 14 days,Non-urgent,0,140,123,7,10
+2024-04-01,X80104,Face to face,Nurse,8 to 14 days,Urgent,1,3,3,0,0
+2024-04-01,X80104,Face to face,Nurse,More than 28 days,Non-urgent,0,116,94,13,9
+2024-04-01,X80104,Face to face,Nurse,More than 28 days,Urgent,1,1,1,0,0
+2024-04-01,X80104,Face to face,Nurse,Same day,Non-urgent,0,262,246,8,8
+2024-04-01,X80104,Face to face,Nurse,Same day,Urgent,1,178,155,7,16
+2024-04-01,X80104,Face to face,Other direct patient care,1 day,Non-urgent,0,72,60,8,4
+2024-04-01,X80104,Face to face,Other direct patient care,1 day,Urgent,1,29,24,2,3
+2024-04-01,X80104,Face to face,Other direct patient care,15 to 21 days,Non-urgent,0,109,90,15,4
+2024-04-01,X80104,Face to face,Other direct patient care,15 to 21 days,Urgent,1,4,3,1,0
+2024-04-01,X80104,Face to face,Other direct patient care,2 to 7 days,Non-urgent,0,192,159,23,10
+2024-04-01,X80104,Face to face,Other direct patient care,2 to 7 days,Urgent,1,43,37,4,2
+2024-04-01,X80104,Face to face,Other direct patient care,22 to 28 days,Non-urgent,0,84,68,8,8
+2024-04-01,X80104,Face to face,Other direct patient care,22 to 28 days,Urgent,1,1,1,0,0
+2024-04-01,X80104,Face to face,Other direct patient care,8 to 14 days,Non-urgent,0,183,153,15,15
+2024-04-01,X80104,Face to face,Other direct patient care,8 to 14 days,Urgent,1,8,7,0,1
+2024-04-01,X80104,Face to face,Other direct patient care,More than 28 days,Non-urgent,0,120,94,20,6
+2024-04-01,X80104,Face to face,Other direct patient care,Same day,Non-urgent,0,404,357,18,29
+2024-04-01,X80104,Face to face,Other direct patient care,Same day,Urgent,1,234,212,5,17
+2024-04-01,X80104,Home visit,GP,1 day,Non-urgent,0,2,2,0,0
+2024-04-01,X80104,Home visit,GP,2 to 7 days,Non-urgent,0,4,3,0,1
+2024-04-01,X80104,Home visit,GP,22 to 28 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80104,Home visit,GP,8 to 14 days,Non-urgent,0,3,3,0,0
+2024-04-01,X80104,Home visit,GP,8 to 14 days,Urgent,1,1,1,0,0
+2024-04-01,X80104,Home visit,GP,More than 28 days,Non-urgent,0,3,3,0,0
+2024-04-01,X80104,Home visit,GP,Same day,Non-urgent,0,9,9,0,0
+2024-04-01,X80104,Home visit,GP,Same day,Urgent,1,3,3,0,0
+2024-04-01,X80104,Home visit,Nurse,2 to 7 days,Non-urgent,0,1,1,0,0
+2024-04-01,X80104,Home visit,Nurse,More than 28 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80104,Home visit,Other direct patient care,2 to 7 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80104,Home visit,Other direct patient care,2 to 7 days,Urgent,1,1,1,0,0
+2024-04-01,X80104,Home visit,Other direct patient care,22 to 28 days,Non-urgent,0,2,2,0,0
+2024-04-01,X80104,Home visit,Other direct patient care,8 to 14 days,Non-urgent,0,2,1,0,1
+2024-04-01,X80104,Home visit,Other direct patient care,More than 28 days,Non-urgent,0,3,3,0,0
+2024-04-01,X80104,Home visit,Other direct patient care,Same day,Non-urgent,0,4,3,0,1
+2024-04-01,X80104,Home visit,Other direct patient care,Same day,Urgent,1,1,1,0,0
+2024-04-01,X80104,Online / video,GP,1 day,Non-urgent,0,14,12,1,1

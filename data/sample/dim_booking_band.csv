@@ -1,0 +1,8 @@
+booking_band,band_order,within_2_weeks,over_28_days,band_short
+Same day,1,1,0,Same day
+1 day,2,1,0,1 day
+2 to 7 days,3,1,0,2-7 days
+8 to 14 days,4,1,0,8-14 days
+15 to 21 days,5,0,0,15-21 days
+22 to 28 days,6,0,0,22-28 days
+More than 28 days,7,0,1,28+ days

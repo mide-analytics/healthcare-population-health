@@ -1,0 +1,41 @@
+## Overview
+## Access & Appointments
+  quick filter Month  on 'GP appointments (Record: Summary, Mode, Band)': AC Appointments, AC Same Day, AC Within 2 Weeks, AC Urgent Same Day, AC Face to Face, AC Did Not Attend, AC Appointments By Mode, AC Time From Booking, AC Within 2 Weeks By PCN, AC DNA By Booking Band
+      not affected: -
+  quick filter PCN    on 'GP appointments (Record: Summary, Mode, Band)': AC Appointments, AC Same Day, AC Within 2 Weeks, AC Urgent Same Day, AC Face to Face, AC Did Not Attend, AC Appointments By Mode, AC Time From Booking, AC Within 2 Weeks By PCN, AC DNA By Booking Band
+      not affected: -
+  quick filter IMD Quintile on 'GP appointments (Record: Summary, Mode, Band)': AC Appointments, AC Same Day, AC Within 2 Weeks, AC Urgent Same Day, AC Face to Face, AC Did Not Attend, AC Appointments By Mode, AC Time From Booking, AC Within 2 Weeks By PCN, AC DNA By Booking Band
+      not affected: -
+  action AC Within 2 Weeks By PCN -> PCN: AC Appointments, AC Same Day, AC Within 2 Weeks, AC Urgent Same Day, AC Face to Face, AC Did Not Attend, AC Appointments By Mode, AC Time From Booking, AC DNA By Booking Band
+## Workforce & Capacity
+  quick filter Month  on 'Workforce (Record: Summary, Staff group, Staff type)': WF GP per 10000, WF Patients per GP, WF ARRS FTE, WF Nurses per 10000, WF Appointments per FTE, WF Total FTE, WF Workforce Trend, WF ARRS Roles, WF Patients per GP By PCN, WF Appointments By Staff Type
+      not affected: -
+  quick filter PCN    on 'Workforce (Record: Summary, Staff group, Staff type)': WF GP per 10000, WF Patients per GP, WF ARRS FTE, WF Nurses per 10000, WF Appointments per FTE, WF Total FTE, WF Workforce Trend, WF ARRS Roles, WF Patients per GP By PCN, WF Appointments By Staff Type
+      not affected: -
+  quick filter IMD Quintile on 'Workforce (Record: Summary, Staff group, Staff type)': WF GP per 10000, WF Patients per GP, WF ARRS FTE, WF Nurses per 10000, WF Appointments per FTE, WF Total FTE, WF Workforce Trend, WF ARRS Roles, WF Patients per GP By PCN, WF Appointments By Staff Type
+      not affected: -
+  action WF Patients per GP By PCN -> PCN: WF GP per 10000, WF Patients per GP, WF ARRS FTE, WF Nurses per 10000, WF Appointments per FTE, WF Total FTE, WF Workforce Trend, WF ARRS Roles, WF Appointments By Staff Type
+## Long-Term Conditions
+  quick filter Month  on 'Long-term conditions (practice x condition)': LT Hypertension Prevalence, LT Hypertension Detection, LT BP to Target, LT Diabetes HbA1c, LT AF Anticoagulated, LT COPD Reviewed, LT Prevalence By Condition, LT Achievement By Indicator, LT BP By Practice, LT Detection Trend
+      not affected: -
+  quick filter PCN    on 'Long-term conditions (practice x condition)': LT Hypertension Prevalence, LT Hypertension Detection, LT BP to Target, LT Diabetes HbA1c, LT AF Anticoagulated, LT COPD Reviewed, LT Prevalence By Condition, LT Achievement By Indicator, LT BP By Practice, LT Detection Trend
+      not affected: -
+  quick filter IMD Quintile on 'Long-term conditions (practice x condition)': LT Hypertension Prevalence, LT Hypertension Detection, LT BP to Target, LT Diabetes HbA1c, LT AF Anticoagulated, LT COPD Reviewed, LT Prevalence By Condition, LT Achievement By Indicator, LT BP By Practice, LT Detection Trend
+      not affected: -
+  action LT BP By Practice -> Practice Name: LT Hypertension Prevalence, LT Hypertension Detection, LT BP to Target, LT Diabetes HbA1c, LT AF Anticoagulated, LT COPD Reviewed, LT Prevalence By Condition, LT Achievement By Indicator, LT Detection Trend
+## Prevention & Screening
+  quick filter Month  on 'Prevention (Record: Childhood, Flu, Screening)': PV 6-in-1 12 Months, PV MMR1 24 Months, PV MMR2 5 Years, PV Flu 65 Season to Date, PV Cervical 25 to 49, PV Bowel 60 to 74, PV Childhood Trend, PV Flu Season, PV MMR1 By PCN, PV Screening By Programme
+      not affected: -
+  quick filter PCN    on 'Prevention (Record: Childhood, Flu, Screening)': PV 6-in-1 12 Months, PV MMR1 24 Months, PV MMR2 5 Years, PV Flu 65 Season to Date, PV Cervical 25 to 49, PV Bowel 60 to 74, PV Childhood Trend, PV Flu Season, PV MMR1 By PCN, PV Screening By Programme
+      not affected: -
+  quick filter IMD Quintile on 'Prevention (Record: Childhood, Flu, Screening)': PV 6-in-1 12 Months, PV MMR1 24 Months, PV MMR2 5 Years, PV Flu 65 Season to Date, PV Cervical 25 to 49, PV Bowel 60 to 74, PV Childhood Trend, PV Flu Season, PV MMR1 By PCN, PV Screening By Programme
+      not affected: -
+  action PV MMR1 By PCN -> PCN: PV 6-in-1 12 Months, PV MMR1 24 Months, PV MMR2 5 Years, PV Flu 65 Season to Date, PV Cervical 25 to 49, PV Bowel 60 to 74, PV Childhood Trend, PV Flu Season, PV Screening By Programme
+## Scenarios & Inequalities
+  quick filter Month  on 'Inequalities (practice: BP, ACSC, MMR1)': EQ BP Gap, EQ ACSC Ratio, EQ MMR1 Most Deprived, EQ BP By Deprivation
+      not affected: WI BP Scenario, WI Extra Patients, WI Events Avoided, WI Events Curve, WI BP Path, WI Scenario Table
+  quick filter PCN    on 'Inequalities (practice: BP, ACSC, MMR1)': EQ BP Gap, EQ ACSC Ratio, EQ MMR1 Most Deprived, EQ BP By Deprivation
+      not affected: WI BP Scenario, WI Extra Patients, WI Events Avoided, WI Events Curve, WI BP Path, WI Scenario Table
+  quick filter IMD Quintile on 'Inequalities (practice: BP, ACSC, MMR1)': EQ BP Gap, EQ ACSC Ratio, EQ MMR1 Most Deprived, EQ BP By Deprivation
+      not affected: WI BP Scenario, WI Extra Patients, WI Events Avoided, WI Events Curve, WI BP Path, WI Scenario Table
+  action EQ BP By Deprivation -> IMD Quintile: EQ BP Gap, EQ ACSC Ratio, EQ MMR1 Most Deprived

@@ -1,0 +1,11 @@
+programme,programme_type,programme_group,programme_order,target
+6-in-1 at 12 months,Vaccination,Childhood,1,0.95
+MMR1 at 24 months,Vaccination,Childhood,2,0.95
+MMR2 at 5 years,Vaccination,Childhood,3,0.95
+Flu 65 and over,Vaccination,Seasonal flu,4,0.75
+Flu under 65 at risk,Vaccination,Seasonal flu,5,0.55
+Flu 2 to 3 years,Vaccination,Seasonal flu,6,0.5
+Cervical 25 to 49,Screening,Cervical screening,7,0.8
+Cervical 50 to 64,Screening,Cervical screening,8,0.8
+Breast 53 to 70,Screening,Breast screening,9,0.7
+Bowel 60 to 74,Screening,Bowel screening,10,0.6

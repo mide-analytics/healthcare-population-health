@@ -1,0 +1,12 @@
+OV ACSC By Deprivation @ Overview: 5 cols x 78.0px (need 16.0), longest 17 ch
+AC Time From Booking @ Access & Appointments: 7 rows x 30.7px (need 16.4), longest label 10 ch (fits 10), header 86px of 464px, labels=on
+AC Within 2 Weeks By PCN @ Access & Appointments: 8 rows x 67.6px (need 16.4), longest label 15 ch (fits 15), header 119px of 340px, labels=on
+AC DNA By Booking Band @ Access & Appointments: 7 cols x 73.4px (need 72.0), longest 10 ch
+WF ARRS Roles @ Workforce & Capacity: 8 rows x 26.9px (need 16.4), longest label 30 ch (fits 32), header 230px of 464px, labels=on
+WF Patients per GP By PCN @ Workforce & Capacity: 8 rows x 67.6px (need 16.4), longest label 15 ch (fits 15), header 119px of 340px, labels=on
+LT Prevalence By Condition @ Long-Term Conditions: 10 rows x 21.5px (need 16.4), longest label 22 ch (fits 23), header 166px of 588px, labels=on
+LT BP By Practice @ Long-Term Conditions: 12 rows x 45.1px (need 16.4), longest label 14 ch (fits 15), header 113px of 340px, labels=on
+PV MMR1 By PCN @ Prevention & Screening: 8 rows x 67.6px (need 16.4), longest label 15 ch (fits 15), header 119px of 340px, labels=on
+PV Screening By Programme @ Prevention & Screening: 4 rows x 53.8px (need 16.4), longest label 17 ch (fits 20), header 152px of 588px, labels=on
+WI Events Curve @ Scenarios & Inequalities: 11 cols x 46.7px (need 19.2), longest 2 ch
+EQ BP By Deprivation @ Scenarios & Inequalities: 5 cols x 102.8px (need 16.0), longest 17 ch

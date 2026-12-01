@@ -1,0 +1,11 @@
+condition_code,condition,denominator_basis,indicator,condition_order,has_indicator,indicator_label
+HYP,Hypertension,All ages,Treated to target BP,1,1,Hypertension: Treated to target BP
+DEP,Depression,18+,,2,0,
+OB,Obesity,18+,,3,0,
+DM,Diabetes,18+,HbA1c 58 mmol/mol or less,4,1,Diabetes: HbA1c 58 mmol/mol or less
+AST,Asthma,All ages,Annual asthma review,5,1,Asthma: Annual asthma review
+CKD,Chronic kidney disease,18+,,6,0,
+CHD,Coronary heart disease,All ages,BP 140/90 or less,7,1,Coronary heart disease: BP 140/90 or less
+AF,Atrial fibrillation,All ages,Anticoagulated (CHA2DS2-VASc 2+),8,1,Atrial fibrillation: Anticoagulated (CHA2DS2-VASc 2+)
+COPD,COPD,All ages,Annual COPD review,9,1,COPD: Annual COPD review
+STIA,Stroke and TIA,All ages,BP 140/90 or less,10,1,Stroke and TIA: BP 140/90 or less

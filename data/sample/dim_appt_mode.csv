@@ -1,0 +1,6 @@
+appt_mode,mode_order,is_face_to_face
+Face to face,1,1
+Telephone,2,0
+Online / video,3,0
+Home visit,4,1
+Unknown,5,0

@@ -1,0 +1,11 @@
+kpi_order,kpi,polarity,target,standard
+1,Hypertension treated to target BP,Higher,0.8,80% national ambition; CVD Modern Service Framework three-year target 75%
+2,Clinically urgent appointments same day,Higher,0.9,90% (Medium Term Planning Framework 2026/27)
+3,6-in-1 at 12 months,Higher,0.95,95% (WHO / UKHSA)
+4,MMR1 at 24 months,Higher,0.95,95% (WHO / UKHSA)
+5,MMR2 at 5 years,Higher,0.95,95% (WHO / UKHSA)
+6,Flu 65 and over (2025/26 season),Higher,0.75,"75% (WHO / UKHSA, end of season)"
+7,Cervical screening 25 to 49,Higher,0.8,80% national standard
+8,Breast screening 53 to 70,Higher,0.7,70% acceptable (80% achievable)
+9,Bowel screening 60 to 74,Higher,0.6,60% (PHOF benchmark)
+10,AF patients anticoagulated,Higher,0.95,"95% (QOF upper threshold, indicative)"

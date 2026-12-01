@@ -1,0 +1,37 @@
+practice_code,practice_name,practice_short,pcn_id,pcn_short,imd_quintile,imd_label,core20,setting,latitude,longitude,list_size_latest,practice_order
+X80101,Beckside Surgery,Beckside,P01,Ashdene Central,1,Q1 most deprived,1,Urban,54.062,-0.4134,6657,1
+X80102,Elmfield Medical Centre,Elmfield MC,P01,Ashdene Central,1,Q1 most deprived,1,Urban,54.0848,-0.4328,14615,2
+X80103,Stonegate Health Centre,Stonegate HC,P01,Ashdene Central,1,Q1 most deprived,1,Urban,54.0818,-0.4449,12992,3
+X80104,Fernhill Surgery,Fernhill,P01,Ashdene Central,2,Q2,0,Urban,54.0904,-0.431,15778,4
+X80105,Orchard Practice,Orchard,P01,Ashdene Central,2,Q2,0,Urban,54.1018,-0.4433,13994,5
+X80106,Riverside Medical Practice,Riverside,P01,Ashdene Central,3,Q3,0,Urban,54.0883,-0.4282,7745,6
+X80201,Church View Surgery,Church View,P02,Ashdene North,2,Q2,0,Urban,54.1215,-0.454,13530,7
+X80202,Market Place Surgery,Market Place,P02,Ashdene North,2,Q2,0,Urban,54.0903,-0.4344,13350,8
+X80203,Westgate Medical Centre,Westgate MC,P02,Ashdene North,3,Q3,0,Urban,54.1148,-0.4113,15608,9
+X80204,Priory Health Centre,Priory HC,P02,Ashdene North,3,Q3,0,Urban,54.1042,-0.4416,8913,10
+X80205,Station Road Surgery,Station Road,P02,Ashdene North,4,Q4,0,Urban,54.1264,-0.4624,16015,11
+X80301,Park View Practice,Park View,P03,Millbeck,1,Q1 most deprived,1,Urban,54.069,-0.4904,9678,12
+X80302,Greenacre Surgery,Greenacre,P03,Millbeck,1,Q1 most deprived,1,Urban,54.0705,-0.4676,7535,13
+X80303,Holly Tree Surgery,Holly Tree,P03,Millbeck,2,Q2,0,Urban,54.0682,-0.4862,12809,14
+X80304,Millbeck Health Centre,Millbeck HC,P03,Millbeck,2,Q2,0,Urban,54.0576,-0.4603,9800,15
+X80401,Linden Medical Practice,Linden,P04,Hollinbrook,3,Q3,0,Suburban,54.0456,-0.3596,9202,16
+X80402,Oakwood Surgery,Oakwood,P04,Hollinbrook,3,Q3,0,Suburban,54.0476,-0.4173,9291,17
+X80403,Ashgrove Health Centre,Ashgrove HC,P04,Hollinbrook,4,Q4,0,Suburban,54.0241,-0.3888,5977,18
+X80404,Moorside Surgery,Moorside,P04,Hollinbrook,4,Q4,0,Suburban,54.0249,-0.3626,17167,19
+X80501,Harbour Medical Practice,Harbour,P05,Saltmere Coast,1,Q1 most deprived,1,Coastal,54.1268,-0.3069,13796,20
+X80502,Cliff Top Surgery,Cliff Top,P05,Saltmere Coast,1,Q1 most deprived,1,Coastal,54.1677,-0.2816,13950,21
+X80503,Sandpiper Health Centre,Sandpiper HC,P05,Saltmere Coast,2,Q2,0,Coastal,54.1567,-0.2352,5579,22
+X80504,Lighthouse Surgery,Lighthouse,P05,Saltmere Coast,2,Q2,0,Coastal,54.1645,-0.2463,7610,23
+X80505,Brookfield Practice,Brookfield,P05,Saltmere Coast,3,Q3,0,Coastal,54.1514,-0.2369,8570,24
+X80601,Hawthorn Surgery,Hawthorn,P06,Wolds Rural,4,Q4,0,Rural,54.0238,-0.6628,5793,25
+X80602,Willow Bank Surgery,Willow Bank,P06,Wolds Rural,4,Q4,0,Rural,54.0036,-0.6284,6688,26
+X80603,Cedar House Practice,Cedar House,P06,Wolds Rural,5,Q5 least deprived,0,Rural,54.0001,-0.6898,6135,27
+X80604,Rowan Tree Surgery,Rowan Tree,P06,Wolds Rural,5,Q5 least deprived,0,Rural,54.0192,-0.6417,7836,28
+X80701,Field House Medical Centre,Field House MC,P07,Kestrel Vale,4,Q4,0,Suburban,54.1226,-0.535,10269,29
+X80702,Northfield Surgery,Northfield,P07,Kestrel Vale,5,Q5 least deprived,0,Suburban,54.1489,-0.5393,18008,30
+X80703,Larch Lane Surgery,Larch Lane,P07,Kestrel Vale,5,Q5 least deprived,0,Suburban,54.1276,-0.5641,8474,31
+X80704,Heather Brae Practice,Heather Brae,P07,Kestrel Vale,5,Q5 least deprived,0,Suburban,54.1342,-0.5502,10135,32
+X80801,Castle Hill Surgery,Castle Hill,P08,Larkhollow,2,Q2,0,Market town,53.9826,-0.5047,17046,33
+X80802,Abbey Fields Surgery,Abbey Fields,P08,Larkhollow,3,Q3,0,Market town,53.9726,-0.5245,8752,34
+X80803,Kingfisher Medical Centre,Kingfisher MC,P08,Larkhollow,3,Q3,0,Market town,53.971,-0.5267,9117,35
+X80804,Southview Surgery,Southview,P08,Larkhollow,4,Q4,0,Market town,53.9732,-0.5014,6296,36

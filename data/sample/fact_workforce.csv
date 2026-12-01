@@ -1,0 +1,501 @@
+month_start,practice_code,staff_group,fte,is_estimated
+2024-04-01,X80101,Admin / non-clinical,7.58,0
+2024-05-01,X80101,Admin / non-clinical,7.17,0
+2024-06-01,X80101,Admin / non-clinical,7.55,0
+2024-07-01,X80101,Admin / non-clinical,6.67,0
+2024-08-01,X80101,Admin / non-clinical,7.16,0
+2024-09-01,X80101,Admin / non-clinical,7.49,0
+2024-10-01,X80101,Admin / non-clinical,7.58,0
+2024-11-01,X80101,Admin / non-clinical,7.55,0
+2024-12-01,X80101,Admin / non-clinical,7.65,0
+2025-01-01,X80101,Admin / non-clinical,7.59,0
+2025-02-01,X80101,Admin / non-clinical,7.14,0
+2025-03-01,X80101,Admin / non-clinical,7.24,0
+2025-04-01,X80101,Admin / non-clinical,8.11,0
+2025-05-01,X80101,Admin / non-clinical,7.34,0
+2025-06-01,X80101,Admin / non-clinical,7.38,0
+2025-07-01,X80101,Admin / non-clinical,7.02,0
+2025-08-01,X80101,Admin / non-clinical,8.25,0
+2025-09-01,X80101,Admin / non-clinical,7.45,0
+2025-10-01,X80101,Admin / non-clinical,8.15,0
+2025-11-01,X80101,Admin / non-clinical,7.41,0
+2025-12-01,X80101,Admin / non-clinical,7.75,0
+2026-01-01,X80101,Admin / non-clinical,7.98,0
+2026-02-01,X80101,Admin / non-clinical,8.53,0
+2026-03-01,X80101,Admin / non-clinical,7.69,0
+2026-04-01,X80101,Admin / non-clinical,7.35,0
+2026-05-01,X80101,Admin / non-clinical,7.93,0
+2026-06-01,X80101,Admin / non-clinical,7.83,0
+2026-07-01,X80101,Admin / non-clinical,7.18,0
+2026-08-01,X80101,Admin / non-clinical,8.18,0
+2026-09-01,X80101,Admin / non-clinical,7.58,0
+2026-10-01,X80101,Admin / non-clinical,7.17,0
+2024-04-01,X80101,Care coordinator,0.51,0
+2024-05-01,X80101,Care coordinator,0.52,0
+2024-06-01,X80101,Care coordinator,0.5,0
+2024-07-01,X80101,Care coordinator,0.53,0
+2024-08-01,X80101,Care coordinator,0.52,0
+2024-09-01,X80101,Care coordinator,0.5,0
+2024-10-01,X80101,Care coordinator,0.53,0
+2024-11-01,X80101,Care coordinator,0.53,0
+2024-12-01,X80101,Care coordinator,0.54,0
+2025-01-01,X80101,Care coordinator,0.51,0
+2025-02-01,X80101,Care coordinator,0.53,0
+2025-03-01,X80101,Care coordinator,0.54,0
+2025-04-01,X80101,Care coordinator,0.56,0
+2025-05-01,X80101,Care coordinator,0.52,0
+2025-06-01,X80101,Care coordinator,0.55,0
+2025-07-01,X80101,Care coordinator,0.53,0
+2025-08-01,X80101,Care coordinator,0.58,0
+2025-09-01,X80101,Care coordinator,0.55,0
+2025-10-01,X80101,Care coordinator,0.58,0
+2025-11-01,X80101,Care coordinator,0.56,0
+2025-12-01,X80101,Care coordinator,0.55,0
+2026-01-01,X80101,Care coordinator,0.54,0
+2026-02-01,X80101,Care coordinator,0.56,0
+2026-03-01,X80101,Care coordinator,0.57,0
+2026-04-01,X80101,Care coordinator,0.58,0
+2026-05-01,X80101,Care coordinator,0.56,0
+2026-06-01,X80101,Care coordinator,0.6,0
+2026-07-01,X80101,Care coordinator,0.6,0
+2026-08-01,X80101,Care coordinator,0.6,0
+2026-09-01,X80101,Care coordinator,0.58,0
+2026-10-01,X80101,Care coordinator,0.61,0
+2024-04-01,X80101,Clinical pharmacist,0.71,0
+2024-05-01,X80101,Clinical pharmacist,0.67,0
+2024-06-01,X80101,Clinical pharmacist,0.7,0
+2024-07-01,X80101,Clinical pharmacist,0.71,0
+2024-08-01,X80101,Clinical pharmacist,0.71,0
+2024-09-01,X80101,Clinical pharmacist,0.7,0
+2024-10-01,X80101,Clinical pharmacist,0.74,0
+2024-11-01,X80101,Clinical pharmacist,0.69,0
+2024-12-01,X80101,Clinical pharmacist,0.69,0
+2025-01-01,X80101,Clinical pharmacist,0.75,0
+2025-02-01,X80101,Clinical pharmacist,0.71,0
+2025-03-01,X80101,Clinical pharmacist,0.75,0
+2025-04-01,X80101,Clinical pharmacist,0.68,0
+2025-05-01,X80101,Clinical pharmacist,0.74,0
+2025-06-01,X80101,Clinical pharmacist,0.76,0
+2025-07-01,X80101,Clinical pharmacist,0.72,0
+2025-08-01,X80101,Clinical pharmacist,0.76,0
+2025-09-01,X80101,Clinical pharmacist,0.8,0
+2025-10-01,X80101,Clinical pharmacist,0.75,0
+2025-11-01,X80101,Clinical pharmacist,0.75,0
+2025-12-01,X80101,Clinical pharmacist,0.77,0
+2026-01-01,X80101,Clinical pharmacist,0.78,0
+2026-02-01,X80101,Clinical pharmacist,0.75,0
+2026-03-01,X80101,Clinical pharmacist,0.76,0
+2026-04-01,X80101,Clinical pharmacist,0.81,0
+2026-05-01,X80101,Clinical pharmacist,0.8,0
+2026-06-01,X80101,Clinical pharmacist,0.81,0
+2026-07-01,X80101,Clinical pharmacist,0.8,0
+2026-08-01,X80101,Clinical pharmacist,0.83,0
+2026-09-01,X80101,Clinical pharmacist,0.8,0
+2026-10-01,X80101,Clinical pharmacist,0.81,0
+2024-04-01,X80101,First contact physiotherapist,0.18,0
+2024-05-01,X80101,First contact physiotherapist,0.19,0
+2024-06-01,X80101,First contact physiotherapist,0.18,0
+2024-07-01,X80101,First contact physiotherapist,0.19,0
+2024-08-01,X80101,First contact physiotherapist,0.17,0
+2024-09-01,X80101,First contact physiotherapist,0.17,0
+2024-10-01,X80101,First contact physiotherapist,0.19,0
+2024-11-01,X80101,First contact physiotherapist,0.19,0
+2024-12-01,X80101,First contact physiotherapist,0.19,0
+2025-01-01,X80101,First contact physiotherapist,0.19,0
+2025-02-01,X80101,First contact physiotherapist,0.19,0
+2025-03-01,X80101,First contact physiotherapist,0.19,0
+2025-04-01,X80101,First contact physiotherapist,0.2,0
+2025-05-01,X80101,First contact physiotherapist,0.2,0
+2025-06-01,X80101,First contact physiotherapist,0.19,0
+2025-07-01,X80101,First contact physiotherapist,0.19,0
+2025-08-01,X80101,First contact physiotherapist,0.19,0
+2025-09-01,X80101,First contact physiotherapist,0.19,0
+2025-10-01,X80101,First contact physiotherapist,0.19,0
+2025-11-01,X80101,First contact physiotherapist,0.2,0
+2025-12-01,X80101,First contact physiotherapist,0.19,0
+2026-01-01,X80101,First contact physiotherapist,0.2,0
+2026-02-01,X80101,First contact physiotherapist,0.2,0
+2026-03-01,X80101,First contact physiotherapist,0.19,0
+2026-04-01,X80101,First contact physiotherapist,0.19,0
+2026-05-01,X80101,First contact physiotherapist,0.2,0
+2026-06-01,X80101,First contact physiotherapist,0.21,0
+2026-07-01,X80101,First contact physiotherapist,0.21,0
+2026-08-01,X80101,First contact physiotherapist,0.19,0
+2026-09-01,X80101,First contact physiotherapist,0.19,0
+2026-10-01,X80101,First contact physiotherapist,0.2,0
+2024-04-01,X80101,GP (fully qualified),2.71,0
+2024-05-01,X80101,GP (fully qualified),2.71,0
+2024-06-01,X80101,GP (fully qualified),2.68,0
+2024-07-01,X80101,GP (fully qualified),2.74,0
+2024-08-01,X80101,GP (fully qualified),2.67,0
+2024-09-01,X80101,GP (fully qualified),2.79,0
+2024-10-01,X80101,GP (fully qualified),2.79,0
+2024-11-01,X80101,GP (fully qualified),2.8,0
+2024-12-01,X80101,GP (fully qualified),2.79,0
+2025-01-01,X80101,GP (fully qualified),2.79,0
+2025-02-01,X80101,GP (fully qualified),2.78,0
+2025-03-01,X80101,GP (fully qualified),2.77,0
+2025-04-01,X80101,GP (fully qualified),2.85,0
+2025-05-01,X80101,GP (fully qualified),2.8,0
+2025-06-01,X80101,GP (fully qualified),2.89,0
+2025-07-01,X80101,GP (fully qualified),2.81,0
+2025-08-01,X80101,GP (fully qualified),2.86,0
+2025-09-01,X80101,GP (fully qualified),2.87,0
+2025-10-01,X80101,GP (fully qualified),2.85,0
+2025-11-01,X80101,GP (fully qualified),2.85,0
+2025-12-01,X80101,GP (fully qualified),2.9,0
+2026-01-01,X80101,GP (fully qualified),2.88,0
+2026-02-01,X80101,GP (fully qualified),2.87,0
+2026-03-01,X80101,GP (fully qualified),2.85,0
+2026-04-01,X80101,GP (fully qualified),2.92,0
+2026-05-01,X80101,GP (fully qualified),2.9,0
+2026-06-01,X80101,GP (fully qualified),2.93,0
+2026-07-01,X80101,GP (fully qualified),2.94,0
+2026-08-01,X80101,GP (fully qualified),2.97,0
+2026-09-01,X80101,GP (fully qualified),2.9,0
+2026-10-01,X80101,GP (fully qualified),2.95,0
+2024-04-01,X80101,GP in training,0.57,0
+2024-05-01,X80101,GP in training,0.54,0
+2024-06-01,X80101,GP in training,0.59,0
+2024-07-01,X80101,GP in training,0.58,0
+2024-08-01,X80101,GP in training,0.58,0
+2024-09-01,X80101,GP in training,0.61,0
+2024-10-01,X80101,GP in training,0.54,0
+2024-11-01,X80101,GP in training,0.61,0
+2024-12-01,X80101,GP in training,0.63,0
+2025-01-01,X80101,GP in training,0.61,0
+2025-02-01,X80101,GP in training,0.58,0
+2025-03-01,X80101,GP in training,0.66,0
+2025-04-01,X80101,GP in training,0.59,0
+2025-05-01,X80101,GP in training,0.65,0
+2025-06-01,X80101,GP in training,0.56,0
+2025-07-01,X80101,GP in training,0.59,0
+2025-08-01,X80101,GP in training,0.63,0
+2025-09-01,X80101,GP in training,0.64,0
+2025-10-01,X80101,GP in training,0.65,0
+2025-11-01,X80101,GP in training,0.6,0
+2025-12-01,X80101,GP in training,0.62,0
+2026-01-01,X80101,GP in training,0.63,0
+2026-02-01,X80101,GP in training,0.63,0
+2026-03-01,X80101,GP in training,0.62,0
+2026-04-01,X80101,GP in training,0.55,0
+2026-05-01,X80101,GP in training,0.59,0
+2026-06-01,X80101,GP in training,0.64,0
+2026-07-01,X80101,GP in training,0.64,0
+2026-08-01,X80101,GP in training,0.62,0
+2026-09-01,X80101,GP in training,0.58,0
+2026-10-01,X80101,GP in training,0.52,0
+2024-04-01,X80101,Healthcare assistant / phlebotomist,1.29,0
+2024-05-01,X80101,Healthcare assistant / phlebotomist,1.26,0
+2024-06-01,X80101,Healthcare assistant / phlebotomist,1.16,0
+2024-07-01,X80101,Healthcare assistant / phlebotomist,1.32,0
+2024-08-01,X80101,Healthcare assistant / phlebotomist,1.21,0
+2024-09-01,X80101,Healthcare assistant / phlebotomist,1.3,0
+2024-10-01,X80101,Healthcare assistant / phlebotomist,1.31,0
+2024-11-01,X80101,Healthcare assistant / phlebotomist,1.34,0
+2024-12-01,X80101,Healthcare assistant / phlebotomist,1.42,0
+2025-01-01,X80101,Healthcare assistant / phlebotomist,1.41,0
+2025-02-01,X80101,Healthcare assistant / phlebotomist,1.27,0
+2025-03-01,X80101,Healthcare assistant / phlebotomist,1.28,0
+2025-04-01,X80101,Healthcare assistant / phlebotomist,1.36,0
+2025-05-01,X80101,Healthcare assistant / phlebotomist,1.28,0
+2025-06-01,X80101,Healthcare assistant / phlebotomist,1.37,0
+2025-07-01,X80101,Healthcare assistant / phlebotomist,1.27,0
+2025-08-01,X80101,Healthcare assistant / phlebotomist,1.2,0
+2025-09-01,X80101,Healthcare assistant / phlebotomist,1.32,0
+2025-10-01,X80101,Healthcare assistant / phlebotomist,1.35,0
+2025-11-01,X80101,Healthcare assistant / phlebotomist,1.29,0
+2025-12-01,X80101,Healthcare assistant / phlebotomist,1.42,0
+2026-01-01,X80101,Healthcare assistant / phlebotomist,1.46,0
+2026-02-01,X80101,Healthcare assistant / phlebotomist,1.47,0
+2026-03-01,X80101,Healthcare assistant / phlebotomist,1.46,0
+2026-04-01,X80101,Healthcare assistant / phlebotomist,1.5,0
+2026-05-01,X80101,Healthcare assistant / phlebotomist,1.42,0
+2026-06-01,X80101,Healthcare assistant / phlebotomist,1.32,0
+2026-07-01,X80101,Healthcare assistant / phlebotomist,1.48,0
+2026-08-01,X80101,Healthcare assistant / phlebotomist,1.33,0
+2026-09-01,X80101,Healthcare assistant / phlebotomist,1.24,0
+2026-10-01,X80101,Healthcare assistant / phlebotomist,1.39,0
+2024-04-01,X80101,Mental health practitioner,0.17,0
+2024-05-01,X80101,Mental health practitioner,0.16,0
+2024-06-01,X80101,Mental health practitioner,0.18,0
+2024-07-01,X80101,Mental health practitioner,0.18,0
+2024-08-01,X80101,Mental health practitioner,0.18,0
+2024-09-01,X80101,Mental health practitioner,0.18,0
+2024-10-01,X80101,Mental health practitioner,0.17,0
+2024-11-01,X80101,Mental health practitioner,0.18,0
+2024-12-01,X80101,Mental health practitioner,0.17,0
+2025-01-01,X80101,Mental health practitioner,0.18,0
+2025-02-01,X80101,Mental health practitioner,0.19,0
+2025-03-01,X80101,Mental health practitioner,0.18,0
+2025-04-01,X80101,Mental health practitioner,0.2,0
+2025-05-01,X80101,Mental health practitioner,0.19,0
+2025-06-01,X80101,Mental health practitioner,0.2,0
+2025-07-01,X80101,Mental health practitioner,0.19,0
+2025-08-01,X80101,Mental health practitioner,0.2,0
+2025-09-01,X80101,Mental health practitioner,0.2,0
+2025-10-01,X80101,Mental health practitioner,0.2,0
+2025-11-01,X80101,Mental health practitioner,0.21,0
+2025-12-01,X80101,Mental health practitioner,0.19,0
+2026-01-01,X80101,Mental health practitioner,0.2,0
+2026-02-01,X80101,Mental health practitioner,0.2,0
+2026-03-01,X80101,Mental health practitioner,0.21,0
+2026-04-01,X80101,Mental health practitioner,0.21,0
+2026-05-01,X80101,Mental health practitioner,0.21,0
+2026-06-01,X80101,Mental health practitioner,0.2,0
+2026-07-01,X80101,Mental health practitioner,0.21,0
+2026-08-01,X80101,Mental health practitioner,0.21,0
+2026-09-01,X80101,Mental health practitioner,0.22,0
+2026-10-01,X80101,Mental health practitioner,0.22,0
+2024-04-01,X80101,Paramedic,0.15,0
+2024-05-01,X80101,Paramedic,0.16,0
+2024-06-01,X80101,Paramedic,0.16,0
+2024-07-01,X80101,Paramedic,0.15,0
+2024-08-01,X80101,Paramedic,0.15,0
+2024-09-01,X80101,Paramedic,0.14,0
+2024-10-01,X80101,Paramedic,0.15,0
+2024-11-01,X80101,Paramedic,0.16,0
+2024-12-01,X80101,Paramedic,0.15,0
+2025-01-01,X80101,Paramedic,0.15,0
+2025-02-01,X80101,Paramedic,0.15,0
+2025-03-01,X80101,Paramedic,0.15,0
+2025-04-01,X80101,Paramedic,0.15,0
+2025-05-01,X80101,Paramedic,0.15,0
+2025-06-01,X80101,Paramedic,0.15,0
+2025-07-01,X80101,Paramedic,0.15,0
+2025-08-01,X80101,Paramedic,0.15,0
+2025-09-01,X80101,Paramedic,0.15,0
+2025-10-01,X80101,Paramedic,0.15,0
+2025-11-01,X80101,Paramedic,0.15,0
+2025-12-01,X80101,Paramedic,0.16,0
+2026-01-01,X80101,Paramedic,0.15,0
+2026-02-01,X80101,Paramedic,0.15,0
+2026-03-01,X80101,Paramedic,0.15,0
+2026-04-01,X80101,Paramedic,0.16,0
+2026-05-01,X80101,Paramedic,0.15,0
+2026-06-01,X80101,Paramedic,0.14,0
+2026-07-01,X80101,Paramedic,0.16,0
+2026-08-01,X80101,Paramedic,0.15,0
+2026-09-01,X80101,Paramedic,0.15,0
+2026-10-01,X80101,Paramedic,0.15,0
+2024-04-01,X80101,Pharmacy technician,0.26,0
+2024-05-01,X80101,Pharmacy technician,0.24,0
+2024-06-01,X80101,Pharmacy technician,0.27,0
+2024-07-01,X80101,Pharmacy technician,0.27,0
+2024-08-01,X80101,Pharmacy technician,0.28,0
+2024-09-01,X80101,Pharmacy technician,0.26,0
+2024-10-01,X80101,Pharmacy technician,0.27,0
+2024-11-01,X80101,Pharmacy technician,0.25,0
+2024-12-01,X80101,Pharmacy technician,0.26,0
+2025-01-01,X80101,Pharmacy technician,0.26,0
+2025-02-01,X80101,Pharmacy technician,0.28,0
+2025-03-01,X80101,Pharmacy technician,0.27,0
+2025-04-01,X80101,Pharmacy technician,0.27,0
+2025-05-01,X80101,Pharmacy technician,0.28,0
+2025-06-01,X80101,Pharmacy technician,0.29,0
+2025-07-01,X80101,Pharmacy technician,0.28,0
+2025-08-01,X80101,Pharmacy technician,0.28,0
+2025-09-01,X80101,Pharmacy technician,0.27,0
+2025-10-01,X80101,Pharmacy technician,0.29,0
+2025-11-01,X80101,Pharmacy technician,0.29,0
+2025-12-01,X80101,Pharmacy technician,0.29,0
+2026-01-01,X80101,Pharmacy technician,0.29,0
+2026-02-01,X80101,Pharmacy technician,0.3,0
+2026-03-01,X80101,Pharmacy technician,0.3,0
+2026-04-01,X80101,Pharmacy technician,0.31,0
+2026-05-01,X80101,Pharmacy technician,0.31,0
+2026-06-01,X80101,Pharmacy technician,0.29,0
+2026-07-01,X80101,Pharmacy technician,0.29,0
+2026-08-01,X80101,Pharmacy technician,0.32,0
+2026-09-01,X80101,Pharmacy technician,0.29,0
+2026-10-01,X80101,Pharmacy technician,0.31,0
+2024-04-01,X80101,Physician associate,0.21,0
+2024-05-01,X80101,Physician associate,0.21,0
+2024-06-01,X80101,Physician associate,0.21,0
+2024-07-01,X80101,Physician associate,0.2,0
+2024-08-01,X80101,Physician associate,0.21,0
+2024-09-01,X80101,Physician associate,0.19,0
+2024-10-01,X80101,Physician associate,0.2,0
+2024-11-01,X80101,Physician associate,0.18,0
+2024-12-01,X80101,Physician associate,0.19,0
+2025-01-01,X80101,Physician associate,0.18,0
+2025-02-01,X80101,Physician associate,0.19,0
+2025-03-01,X80101,Physician associate,0.18,0
+2025-04-01,X80101,Physician associate,0.17,0
+2025-05-01,X80101,Physician associate,0.18,0
+2025-06-01,X80101,Physician associate,0.19,0
+2025-07-01,X80101,Physician associate,0.17,0
+2025-08-01,X80101,Physician associate,0.17,0
+2025-09-01,X80101,Physician associate,0.17,0
+2025-10-01,X80101,Physician associate,0.16,0
+2025-11-01,X80101,Physician associate,0.16,0
+2025-12-01,X80101,Physician associate,0.16,0
+2026-01-01,X80101,Physician associate,0.16,0
+2026-02-01,X80101,Physician associate,0.15,0
+2026-03-01,X80101,Physician associate,0.15,0
+2026-04-01,X80101,Physician associate,0.15,0
+2026-05-01,X80101,Physician associate,0.14,0
+2026-06-01,X80101,Physician associate,0.14,0
+2026-07-01,X80101,Physician associate,0.14,0
+2026-08-01,X80101,Physician associate,0.14,0
+2026-09-01,X80101,Physician associate,0.14,0
+2026-10-01,X80101,Physician associate,0.14,0
+2024-04-01,X80101,Practice nurse,1.5,0
+2024-05-01,X80101,Practice nurse,1.63,0
+2024-06-01,X80101,Practice nurse,1.68,0
+2024-07-01,X80101,Practice nurse,1.77,0
+2024-08-01,X80101,Practice nurse,1.75,0
+2024-09-01,X80101,Practice nurse,1.75,0
+2024-10-01,X80101,Practice nurse,1.7,0
+2024-11-01,X80101,Practice nurse,1.72,0
+2024-12-01,X80101,Practice nurse,1.79,0
+2025-01-01,X80101,Practice nurse,1.67,0
+2025-02-01,X80101,Practice nurse,1.55,0
+2025-03-01,X80101,Practice nurse,1.68,0
+2025-04-01,X80101,Practice nurse,1.63,0
+2025-05-01,X80101,Practice nurse,1.76,0
+2025-06-01,X80101,Practice nurse,1.67,0
+2025-07-01,X80101,Practice nurse,1.66,0
+2025-08-01,X80101,Practice nurse,1.61,0
+2025-09-01,X80101,Practice nurse,1.66,0
+2025-10-01,X80101,Practice nurse,1.71,0
+2025-11-01,X80101,Practice nurse,1.67,0
+2025-12-01,X80101,Practice nurse,1.76,0
+2026-01-01,X80101,Practice nurse,1.76,0
+2026-02-01,X80101,Practice nurse,1.45,0
+2026-03-01,X80101,Practice nurse,1.94,0
+2026-04-01,X80101,Practice nurse,1.64,0
+2026-05-01,X80101,Practice nurse,1.74,0
+2026-06-01,X80101,Practice nurse,1.72,0
+2026-07-01,X80101,Practice nurse,1.71,0
+2026-08-01,X80101,Practice nurse,1.68,0
+2026-09-01,X80101,Practice nurse,1.78,0
+2026-10-01,X80101,Practice nurse,1.68,0
+2024-04-01,X80101,Social prescribing link worker,0.3,0
+2024-05-01,X80101,Social prescribing link worker,0.31,0
+2024-06-01,X80101,Social prescribing link worker,0.3,0
+2024-07-01,X80101,Social prescribing link worker,0.29,0
+2024-08-01,X80101,Social prescribing link worker,0.3,0
+2024-09-01,X80101,Social prescribing link worker,0.3,0
+2024-10-01,X80101,Social prescribing link worker,0.3,0
+2024-11-01,X80101,Social prescribing link worker,0.32,0
+2024-12-01,X80101,Social prescribing link worker,0.31,0
+2025-01-01,X80101,Social prescribing link worker,0.31,0
+2025-02-01,X80101,Social prescribing link worker,0.32,0
+2025-03-01,X80101,Social prescribing link worker,0.32,0
+2025-04-01,X80101,Social prescribing link worker,0.31,0
+2025-05-01,X80101,Social prescribing link worker,0.32,0
+2025-06-01,X80101,Social prescribing link worker,0.31,0
+2025-07-01,X80101,Social prescribing link worker,0.32,0
+2025-08-01,X80101,Social prescribing link worker,0.32,0
+2025-09-01,X80101,Social prescribing link worker,0.31,0
+2025-10-01,X80101,Social prescribing link worker,0.32,0
+2025-11-01,X80101,Social prescribing link worker,0.34,0
+2025-12-01,X80101,Social prescribing link worker,0.35,0
+2026-01-01,X80101,Social prescribing link worker,0.34,0
+2026-02-01,X80101,Social prescribing link worker,0.34,0
+2026-03-01,X80101,Social prescribing link worker,0.33,0
+2026-04-01,X80101,Social prescribing link worker,0.34,0
+2026-05-01,X80101,Social prescribing link worker,0.32,0
+2026-06-01,X80101,Social prescribing link worker,0.34,0
+2026-07-01,X80101,Social prescribing link worker,0.34,0
+2026-08-01,X80101,Social prescribing link worker,0.34,0
+2026-09-01,X80101,Social prescribing link worker,0.33,0
+2026-10-01,X80101,Social prescribing link worker,0.36,0
+2024-04-01,X80102,Admin / non-clinical,17.18,0
+2024-05-01,X80102,Admin / non-clinical,17.22,0
+2024-06-01,X80102,Admin / non-clinical,16.63,0
+2024-07-01,X80102,Admin / non-clinical,16.75,0
+2024-08-01,X80102,Admin / non-clinical,16.81,0
+2024-09-01,X80102,Admin / non-clinical,16.54,0
+2024-10-01,X80102,Admin / non-clinical,14.2,0
+2024-11-01,X80102,Admin / non-clinical,15.51,0
+2024-12-01,X80102,Admin / non-clinical,15.77,0
+2025-01-01,X80102,Admin / non-clinical,17.11,0
+2025-02-01,X80102,Admin / non-clinical,17.17,0
+2025-03-01,X80102,Admin / non-clinical,15.65,0
+2025-04-01,X80102,Admin / non-clinical,16.95,0
+2025-05-01,X80102,Admin / non-clinical,16.46,0
+2025-06-01,X80102,Admin / non-clinical,15.38,0
+2025-07-01,X80102,Admin / non-clinical,15.56,0
+2025-08-01,X80102,Admin / non-clinical,16.1,0
+2025-09-01,X80102,Admin / non-clinical,17.07,0
+2025-10-01,X80102,Admin / non-clinical,16.59,0
+2025-11-01,X80102,Admin / non-clinical,16.15,0
+2025-12-01,X80102,Admin / non-clinical,16.19,0
+2026-01-01,X80102,Admin / non-clinical,16.71,0
+2026-02-01,X80102,Admin / non-clinical,16.32,0
+2026-03-01,X80102,Admin / non-clinical,16.93,0
+2026-04-01,X80102,Admin / non-clinical,17.22,0
+2026-05-01,X80102,Admin / non-clinical,16.97,0
+2026-06-01,X80102,Admin / non-clinical,17.67,0
+2026-07-01,X80102,Admin / non-clinical,18.17,0
+2026-08-01,X80102,Admin / non-clinical,16.16,0
+2026-09-01,X80102,Admin / non-clinical,17.65,0
+2026-10-01,X80102,Admin / non-clinical,16.38,0
+2024-04-01,X80102,Care coordinator,1.12,0
+2024-05-01,X80102,Care coordinator,1.17,0
+2024-06-01,X80102,Care coordinator,1.15,0
+2024-07-01,X80102,Care coordinator,1.16,0
+2024-08-01,X80102,Care coordinator,1.13,0
+2024-09-01,X80102,Care coordinator,1.17,0
+2024-10-01,X80102,Care coordinator,1.12,0
+2024-11-01,X80102,Care coordinator,1.18,0
+2024-12-01,X80102,Care coordinator,1.18,0
+2025-01-01,X80102,Care coordinator,1.2,0
+2025-02-01,X80102,Care coordinator,1.18,0
+2025-03-01,X80102,Care coordinator,1.25,0
+2025-04-01,X80102,Care coordinator,1.19,0
+2025-05-01,X80102,Care coordinator,1.27,0
+2025-06-01,X80102,Care coordinator,1.16,0
+2025-07-01,X80102,Care coordinator,1.15,0
+2025-08-01,X80102,Care coordinator,1.23,0
+2025-09-01,X80102,Care coordinator,1.19,0
+2025-10-01,X80102,Care coordinator,1.26,0
+2025-11-01,X80102,Care coordinator,1.19,0
+2025-12-01,X80102,Care coordinator,1.28,0
+2026-01-01,X80102,Care coordinator,1.28,0
+2026-02-01,X80102,Care coordinator,1.29,0
+2026-03-01,X80102,Care coordinator,1.21,0
+2026-04-01,X80102,Care coordinator,1.31,0
+2026-05-01,X80102,Care coordinator,1.29,0
+2026-06-01,X80102,Care coordinator,1.28,0
+2026-07-01,X80102,Care coordinator,1.32,0
+2026-08-01,X80102,Care coordinator,1.23,0
+2026-09-01,X80102,Care coordinator,1.3,0
+2026-10-01,X80102,Care coordinator,1.35,0
+2024-04-01,X80102,Clinical pharmacist,1.48,0
+2024-05-01,X80102,Clinical pharmacist,1.54,0
+2024-06-01,X80102,Clinical pharmacist,1.55,0
+2024-07-01,X80102,Clinical pharmacist,1.54,0
+2024-08-01,X80102,Clinical pharmacist,1.55,0
+2024-09-01,X80102,Clinical pharmacist,1.54,0
+2024-10-01,X80102,Clinical pharmacist,1.62,0
+2024-11-01,X80102,Clinical pharmacist,1.58,0
+2024-12-01,X80102,Clinical pharmacist,1.57,0
+2025-01-01,X80102,Clinical pharmacist,1.6,0
+2025-02-01,X80102,Clinical pharmacist,1.67,0
+2025-03-01,X80102,Clinical pharmacist,1.55,0
+2025-04-01,X80102,Clinical pharmacist,1.63,0
+2025-05-01,X80102,Clinical pharmacist,1.64,0
+2025-06-01,X80102,Clinical pharmacist,1.65,0
+2025-07-01,X80102,Clinical pharmacist,1.62,0
+2025-08-01,X80102,Clinical pharmacist,1.78,0
+2025-09-01,X80102,Clinical pharmacist,1.56,0
+2025-10-01,X80102,Clinical pharmacist,1.64,0
+2025-11-01,X80102,Clinical pharmacist,1.63,0
+2025-12-01,X80102,Clinical pharmacist,1.63,0
+2026-01-01,X80102,Clinical pharmacist,1.71,0
+2026-02-01,X80102,Clinical pharmacist,1.71,0
+2026-03-01,X80102,Clinical pharmacist,1.73,0
+2026-04-01,X80102,Clinical pharmacist,1.78,0
+2026-05-01,X80102,Clinical pharmacist,1.76,0
+2026-06-01,X80102,Clinical pharmacist,1.71,0
+2026-07-01,X80102,Clinical pharmacist,1.81,0
+2026-08-01,X80102,Clinical pharmacist,1.73,0
+2026-09-01,X80102,Clinical pharmacist,1.8,0
+2026-10-01,X80102,Clinical pharmacist,1.74,0
+2024-04-01,X80102,First contact physiotherapist,0.43,0
+2024-05-01,X80102,First contact physiotherapist,0.41,0
+2024-06-01,X80102,First contact physiotherapist,0.36,0
+2024-07-01,X80102,First contact physiotherapist,0.39,0
